@@ -4,7 +4,7 @@ Padrão visual dos projetos de marceloclr. Vale para **todo projeto novo** e par
 
 - **Repositório:** https://github.com/marceloclr/design-system
 - **Arquivo bruto (para IAs e ferramentas):** https://raw.githubusercontent.com/marceloclr/design-system/main/design-system.md
-- **Tokens prontos:** [`tokens.css`](tokens.css) · **Dicas com fórmula:** [`componentes/dicas.js`](componentes/dicas.js)
+- **Tokens prontos:** [`tokens.css`](tokens.css) · **Dicas com fórmula:** [`componentes/dicas.js`](componentes/dicas.js) · **Amostras por design:** [`amostras.html`](amostras.html)
 - **Origem:** `saneamento/index.html` (setembro de 2026), consolidado em 2026-10-07 com `modulus`/`plantas` (`assets/base.css`) e `apresenta` (temas de slides).
 
 ## 1. Princípios
@@ -170,6 +170,7 @@ Mudanças no padrão são feitas **aqui** primeiro e depois propagadas, registra
 
 ## Histórico
 
+- 2026-12-10: página `amostras.html` com amostras de cada design (base, variantes, DSN-0002 e projetos fora do padrão) e o índice sistema → design. Divergência anotada: os tokens de `seplag-emendas` e `seplag-ppa-loa` usam Kanit/Maitree, ao contrário do que diz a variante "Marca do Governo do Ceará".
 - 2026-12-10: variante "Constelação de rede" registrada para o `br-strat-intel` (seção 9).
 - 2026-11-19: `estudobiblico` ganha o emblema na barra, o título só na barra e o ornamento de fecho no rodapé (seção 9).
 - 2026-11-19: variante `estudobiblico` passa a usar Source Sans 3 na interface, barra fixa e abas (seção 9).

@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amostras do design system · V-10122026-1342</title>
+<meta name="description" content="Amostras dos designs registrados nos sistemas de marceloclr (Papel e Tinta, variantes e visuais fora do padrão), com os sistemas em que cada um é aplicado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;600;800&family=JetBrains+Mono:wght@400;600&family=EB+Garamond:wght@500;600&family=Source+Serif+4:wght@400;600&family=Source+Sans+3:wght@400;600&family=Kanit:wght@400;500;600&family=Maitree:wght@400;600&family=Outfit:wght@400;600&display=swap">
+<script>
+  /* tema salvo antes da pintura (localStorage pode falhar: try/catch) */
+  try { var t = localStorage.getItem("ds-amostras-tema"); if (t === "claro" || t === "escuro") document.documentElement.setAttribute("data-tema", t); } catch (e) {}
+</script>
+<style>
+/* ============ Tokens Papel e Tinta (cópia de tokens.css) ============ */
+:root{
+  color-scheme:light;
+  --papel:#f3f1ec; --papel-2:#e9e6e0; --carta:#fffefc; --carta-2:#faf8f4;
+  --tinta:#1c1f23; --tinta-2:#4a5058; --tinta-3:#737a83;
+  --linha:#d9d4cb; --linha-forte:#c1bab0;
+  --grafite:#3f4750; --latao:#8d7130; --musgo:#4c6847; --ardosia:#3f5c78;
+  --ferrugem:#8a5240; --ameixa:#655070; --ocre:#867123; --carmim:#8b3a3a; --petroleo:#2f5f61; --sepia:#6f5a43;
+  --ok:var(--musgo); --alerta:var(--ocre); --risco:var(--carmim); --neutro:var(--tinta-3); --link:var(--ardosia);
+  --acento:var(--grafite); --acento-tenue:rgba(63,71,80,.09); --acento-medio:rgba(63,71,80,.30);
+  --raio:12px; --raio-p:7px;
+  --sombra:0 1px 1px rgba(28,31,35,.05), 0 10px 26px -18px rgba(28,31,35,.35);
+  --sombra-alta:0 24px 60px -24px rgba(28,31,35,.45);
+  --fonte-corpo:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --fonte-titulo:"IBM Plex Serif",Georgia,serif;
+  --fonte-mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+html[data-tema="escuro"]{
+  color-scheme:dark;
+  --papel:#14171b; --papel-2:#1a1e23; --carta:#1f242a; --carta-2:#242a31;
+  --tinta:#e9e6e0; --tinta-2:#bab5ac; --tinta-3:#8d949d;
+  --linha:#2e343b; --linha-forte:#3e454e;
+  --grafite:#9fa9b4; --latao:#c4a45e; --musgo:#87ab7f; --ardosia:#7ba3c8;
+  --ferrugem:#c68a74; --ameixa:#ab92b8; --ocre:#c0aa4e; --carmim:#cf7d7d; --petroleo:#64a7a9; --sepia:#c0a281;
+  --acento-tenue:rgba(159,169,180,.12); --acento-medio:rgba(159,169,180,.35);
+  --sombra:0 1px 1px rgba(0,0,0,.4), 0 10px 26px -18px rgba(0,0,0,.8);
+  --sombra-alta:0 24px 60px -24px rgba(0,0,0,.9);
+}
+@media (prefers-color-scheme:dark){
+  html:not([data-tema]){
+    color-scheme:dark;
+    --papel:#14171b; --papel-2:#1a1e23; --carta:#1f242a; --carta-2:#242a31;
+    --tinta:#e9e6e0; --tinta-2:#bab5ac; --tinta-3:#8d949d;
+    --linha:#2e343b; --linha-forte:#3e454e;
+    --grafite:#9fa9b4; --latao:#c4a45e; --musgo:#87ab7f; --ardosia:#7ba3c8;
+    --ferrugem:#c68a74; --ameixa:#ab92b8; --ocre:#c0aa4e; --carmim:#cf7d7d; --petroleo:#64a7a9; --sepia:#c0a281;
+    --acento-tenue:rgba(159,169,180,.12); --acento-medio:rgba(159,169,180,.35);
+    --sombra:0 1px 1px rgba(0,0,0,.4), 0 10px 26px -18px rgba(0,0,0,.8);
+    --sombra-alta:0 24px 60px -24px rgba(0,0,0,.9);
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:76px}
+body{margin:0; background:var(--papel); color:var(--tinta); font:400 14px/1.55 var(--fonte-corpo); -webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--fonte-titulo); font-weight:600; letter-spacing:-.01em; margin:0}
+h1{font-size:19px} h2{font-size:17px} h3{font-size:15px} h4{font-size:13.5px}
+p{max-width:72ch}
+a{color:var(--link)}
+.mono,.num{font-family:var(--fonte-mono); font-variant-numeric:tabular-nums}
+.tenue{color:var(--tinta-3)}
+:focus-visible{outline:2px solid var(--ardosia); outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
+
+.bloco{background:var(--carta); border:1px solid var(--linha); border-left:3px solid var(--acento); border-radius:var(--raio); box-shadow:var(--sombra); padding:16px 18px; margin-bottom:16px}
+.bloco > header{display:flex; align-items:baseline; gap:10px; margin-bottom:12px; flex-wrap:wrap}
+.bloco > header h2,.bloco > header h3{color:var(--acento)}
+.bloco > header .legenda{font-size:12px; color:var(--tinta-3); margin-left:auto}
+table{width:100%; border-collapse:collapse; font-size:13px; font-variant-numeric:tabular-nums}
+th,td{text-align:left; padding:8px 12px; border-bottom:1px solid var(--linha); vertical-align:top}
+th{font-weight:600; color:var(--tinta-2); background:var(--carta-2); font-size:12px}
+td.n,th.n{text-align:right; white-space:nowrap}
+.btn{font:500 13px/1 var(--fonte-corpo); color:var(--tinta); background:var(--carta); border:1px solid var(--linha); border-radius:var(--raio-p); padding:8px 12px; cursor:pointer; display:inline-flex; align-items:center; gap:7px}
+.btn:hover{border-color:var(--linha-forte)}
+.selo{display:inline-flex; align-items:center; gap:7px; padding:4px 10px; border:1px solid var(--linha); border-radius:99px; background:var(--carta-2); font-size:12px; color:var(--tinta-2)}
+.selo .pt{width:7px; height:7px; border-radius:50%; background:var(--cor,var(--neutro))}
+.etq{display:inline-block; font-size:11.5px; font-weight:600; padding:2px 8px; border-radius:99px; color:var(--cor); border:1px solid var(--cor); background:color-mix(in srgb,var(--cor) 10%,transparent); white-space:nowrap}
+[data-tip]{cursor:help}
+.dica{position:fixed; z-index:200; top:0; left:0; max-width:360px; width:max-content; background:var(--tinta); color:var(--papel); padding:9px 11px; border-radius:var(--raio-p); font:400 11.5px/1.5 var(--fonte-corpo); box-shadow:var(--sombra-alta); pointer-events:none; opacity:0; transform:translateY(3px); transition:opacity .12s ease, transform .12s ease}
+.dica.visivel{opacity:1; transform:none}
+.dica b{color:var(--papel); font-weight:600}
+.dica .t{display:block; font-family:var(--fonte-titulo); font-size:12.5px; font-weight:600; margin-bottom:4px; padding-bottom:4px; border-bottom:1px solid color-mix(in srgb,var(--papel) 25%,transparent)}
+.dica .l{display:block}
+.dica .l + .l{margin-top:3px}
+.calc{border-bottom:1px dotted var(--tinta-3)}
+
+/* ============ Página ============ */
+.topo{position:sticky; top:0; z-index:50; background:var(--carta); border-bottom:1px solid var(--linha); display:flex; align-items:center; gap:12px; padding:10px 16px; flex-wrap:wrap}
+.marca{width:34px; height:34px; border-radius:9px; background:linear-gradient(135deg,var(--grafite),var(--ardosia)); color:var(--carta); display:grid; place-items:center; font:600 18px var(--fonte-titulo); flex:none}
+.topo .tit{display:flex; flex-direction:column; min-width:0}
+.topo .tit small{font-size:12px; color:var(--tinta-3)}
+.topo .acoes{margin-left:auto; display:flex; gap:8px; align-items:center}
+main{max-width:1440px; margin:0 auto; padding:18px 16px 60px}
+.intro{display:grid; gap:12px; margin-bottom:18px}
+.intro p{margin:0; color:var(--tinta-2)}
+.indice{display:flex; flex-wrap:wrap; gap:6px}
+.indice a{font-size:12.5px; text-decoration:none; color:var(--tinta-2); border:1px solid var(--linha); background:var(--carta); border-radius:99px; padding:4px 11px; display:inline-flex; gap:6px; align-items:center}
+.indice a:hover{border-color:var(--linha-forte); color:var(--tinta)}
+.indice a i{width:8px; height:8px; border-radius:50%; background:var(--cor)}
+.grupo-tit{font:600 12px var(--fonte-corpo); text-transform:uppercase; letter-spacing:.08em; color:var(--tinta-3); margin:26px 0 10px}
+.design > header .num-ds{font-family:var(--fonte-mono); color:var(--tinta-3); font-size:12px}
+.meta{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin-bottom:14px}
+.meta h4{font-size:12px; font-family:var(--fonte-corpo); text-transform:uppercase; letter-spacing:.06em; color:var(--tinta-3); margin-bottom:6px}
+.meta ul{margin:0; padding-left:18px; color:var(--tinta-2)}
+.meta li + li{margin-top:3px}
+.sistemas{display:flex; flex-wrap:wrap; gap:6px}
+.aviso-div{border:1px dashed var(--ocre); border-radius:var(--raio-p); padding:8px 11px; color:var(--tinta-2); background:color-mix(in srgb,var(--ocre) 8%,transparent); font-size:13px; margin-bottom:14px}
+.aviso-div b{color:var(--tinta)}
+.paineis{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr)); gap:14px; margin-bottom:14px}
+.painel-rot{font-size:12px; color:var(--tinta-3); margin:0 0 6px; display:flex; gap:8px; align-items:center}
+.tipos{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr)); gap:10px; margin-bottom:14px}
+.tipo{border:1px solid var(--linha); border-radius:var(--raio-p); padding:10px 12px; background:var(--carta-2)}
+.tipo .papel{font-size:11.5px; color:var(--tinta-3)}
+.tipo .ex{font-size:20px; line-height:1.25; margin:3px 0; color:var(--tinta); overflow-wrap:anywhere}
+.tipo .pilha{font-family:var(--fonte-mono); font-size:11px; color:var(--tinta-2); overflow-wrap:anywhere}
+.cores-wrap{overflow-x:auto}
+.cores td{vertical-align:middle}
+.cores .tk{font-family:var(--fonte-mono); font-size:12px; white-space:nowrap}
+.amo{display:inline-flex; align-items:center; gap:7px; font-family:var(--fonte-mono); font-size:12px; white-space:nowrap}
+.amo i{width:30px; height:20px; border-radius:5px; border:1px solid rgba(128,128,128,.35); background:var(--c)}
+details.cores-det > summary{cursor:pointer; color:var(--tinta-2); font-size:13px; margin:4px 0 8px}
+.rodape-ver{position:fixed; right:10px; bottom:8px; font:400 11px var(--fonte-mono); color:var(--tinta-3); background:var(--carta); border:1px solid var(--linha); border-radius:99px; padding:2px 9px; z-index:40}
+.indice-final td:first-child{font-family:var(--fonte-mono); font-size:12.5px; white-space:nowrap}
+
+/* ============ Amostra genérica (cada design redefine --a-*) ============ */
+.amostra{
+  --a-fundo:#f3f1ec; --a-carta:#fffefc; --a-carta2:#faf8f4; --a-tinta:#1c1f23; --a-tinta2:#4a5058; --a-tinta3:#737a83;
+  --a-linha:#d9d4cb; --a-acento:#3f4750; --a-sobre:#fffefc; --a-raio:12px; --a-raio-p:7px;
+  --a-corpo:"IBM Plex Sans",sans-serif; --a-titulo:"IBM Plex Serif",serif; --a-mono:"IBM Plex Mono",monospace; --a-peso:600;
+  --a-sombra:0 1px 1px rgba(0,0,0,.05),0 10px 26px -18px rgba(0,0,0,.35);
+  background:var(--a-fundo); color:var(--a-tinta); font:400 13.5px/1.5 var(--a-corpo);
+  border:1px solid var(--linha); border-radius:var(--raio); overflow:hidden; position:relative; isolation:isolate;
+}
+.a-topo{display:flex; align-items:center; gap:9px; padding:9px 12px; background:var(--a-carta); border-bottom:1px solid var(--a-linha); position:relative}
+.a-marca{width:26px; height:26px; border-radius:7px; display:grid; place-items:center; font:var(--a-peso) 14px var(--a-titulo); color:var(--a-sobre); background:var(--a-acento); flex:none}
+.a-topo b{font:var(--a-peso) 14px var(--a-titulo); letter-spacing:-.01em}
+.a-selo{margin-left:auto; display:inline-flex; align-items:center; gap:6px; font-size:11px; padding:3px 9px; border-radius:99px; border:1px solid var(--a-linha); background:var(--a-carta2); color:var(--a-tinta2)}
+.a-selo i{width:6px; height:6px; border-radius:50%; background:var(--a-acento)}
+.a-corpo{padding:12px; display:grid; gap:10px}
+.a-h{font:var(--a-peso) 15px/1.3 var(--a-titulo); color:var(--a-acento); margin:0; letter-spacing:-.01em}
+.a-p{margin:0; color:var(--a-tinta2); font-size:13px}
+.a-seg{display:flex; gap:3px; padding:3px; background:var(--a-carta); border:1px solid var(--a-linha); border-radius:99px; width:max-content; max-width:100%; flex-wrap:wrap}
+.a-seg span{font-size:12px; padding:4px 12px; border-radius:99px; color:var(--a-tinta3)}
+.a-seg span.on{background:var(--a-acento); color:var(--a-sobre); font-weight:600}
+.a-cartoes{display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:8px}
+.a-cartao{position:relative; background:var(--a-carta); border:1px solid var(--a-linha); border-radius:var(--a-raio); padding:9px 10px 8px 12px; box-shadow:var(--a-sombra)}
+.a-cartao::before{content:""; position:absolute; inset:0 auto 0 0; width:3px; background:var(--c); border-radius:var(--a-raio) 0 0 var(--a-raio)}
+.a-cartao .rot{display:block; font-size:11px; color:var(--a-tinta3)}
+.a-cartao .val{display:inline-block; font:500 18px/1.25 var(--a-mono); font-variant-numeric:tabular-nums; color:var(--c); letter-spacing:-.02em; margin-top:2px; border-bottom:1px dotted var(--a-tinta3)}
+.a-cartao .nota{display:block; font-size:11px; color:var(--a-tinta3); margin-top:2px}
+.a-tab{width:100%; border-collapse:collapse; font-size:12px; background:var(--a-carta); border:1px solid var(--a-linha); border-radius:var(--a-raio-p); overflow:hidden}
+.a-tab th{background:var(--a-carta2); color:var(--a-tinta2); font-weight:600; font-size:11px; padding:6px 9px; border-bottom:1px solid var(--a-linha)}
+.a-tab td{padding:6px 9px; border-bottom:1px solid var(--a-linha); color:var(--a-tinta)}
+.a-tab td.n{text-align:right; font-family:var(--a-mono); font-variant-numeric:tabular-nums}
+.a-tab tr:last-child td{border-bottom:0}
+.a-linha-acoes{display:flex; flex-wrap:wrap; gap:6px; align-items:center}
+.a-btn{display:inline-flex; align-items:center; font:500 12px/1 var(--a-corpo); padding:7px 11px; border-radius:var(--a-raio-p); border:1px solid var(--a-linha); background:var(--a-carta); color:var(--a-tinta)}
+.a-btn.pri{background:var(--a-acento); border-color:var(--a-acento); color:var(--a-sobre)}
+.a-etq{display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:99px; color:var(--c); border:1px solid var(--c); background:color-mix(in srgb,var(--c) 10%,transparent); white-space:nowrap}
+
+/* ---- Arquitetura (modulus, plantas) ---- */
+.x-arq .a-topo{background:color-mix(in srgb,var(--a-carta2) 76%,transparent); backdrop-filter:blur(14px) saturate(1.2)}
+.x-arq .a-marca{background:var(--a-grafite); border-radius:7px}
+.x-arq .a-marca::after{content:""; width:2px; height:16px; background:var(--a-brass); border-radius:1px}
+.x-arq .a-marca{font-size:0}
+.x-arq .a-chip{font-size:11px; font-weight:500; padding:3px 9px; border-radius:999px; background:var(--a-carta); border:1px solid var(--a-linha); box-shadow:inset 3px 0 0 var(--a-brass)}
+.planta{width:100%; max-width:340px; height:auto; display:block}
+/* ---- Paleta do hub (índigo) ---- */
+.x-hub .a-topo{background:linear-gradient(180deg,#18214a,#0e1530); color:#e8ecfb; border-bottom:0}
+.x-hub .a-topo::after{content:""; position:absolute; left:0; right:0; bottom:0; height:3px; background:linear-gradient(90deg,#14b8a6,#22c55e,#eab308,#f97316,#ec4899,#8b5cf6,#6366f1)}
+.x-hub .a-marca,.x-hub .a-btn.pri,.x-hub .a-seg span.on{background:linear-gradient(135deg,#4f46e5,#7c3aed); border-color:transparent; color:#fff}
+.x-hub .a-selo{background:rgba(255,255,255,.08); border-color:rgba(255,255,255,.18); color:#9aa6cf}
+.x-hub .a-h{font-weight:800; letter-spacing:-.3px}
+.x-hub.lateral .a-miolo{display:grid; grid-template-columns:96px 1fr}
+.x-hub .a-lado{border-right:1px solid var(--a-linha); padding:10px 6px; display:grid; align-content:start; gap:4px; background:var(--a-carta)}
+.x-hub .a-lado span{font-size:11px; padding:5px 7px; border-radius:8px; color:var(--a-tinta2)}
+.x-hub .a-lado span.on{background:linear-gradient(135deg,#4f46e5,#7c3aed); color:#fff}
+/* ---- Livro impresso (estudobiblico) ---- */
+.x-livro .a-topo{background:var(--a-capa); color:var(--a-barra-texto); border-bottom:0}
+.x-livro .a-topo b{color:var(--a-barra-texto)}
+.x-livro .a-marca{background:transparent; border:1.5px solid var(--a-dourado); border-radius:50%; width:30px; height:30px}
+.x-livro .a-selo{background:transparent; border-color:color-mix(in srgb,var(--a-barra-texto) 40%,transparent); color:var(--a-barra-texto)}
+.x-livro .a-p{font-family:var(--a-texto)}
+.x-livro .a-nota{border-left:3px solid var(--a-dourado); padding:6px 10px; background:var(--a-carta2); font:400 13px/1.5 var(--a-texto); color:var(--a-tinta)}
+.x-livro .fecho{display:block; margin:2px auto 0; color:var(--a-dourado)}
+/* ---- Telemetria ROG ---- */
+.x-rog .a-cartao,.x-rog .a-tab{clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); border-radius:0}
+.x-rog .a-cartao::before{display:none}
+.x-rog .a-cartao::after{content:""; position:absolute; top:0; left:10px; width:46px; height:3px; background:var(--a-acento); transform:skewX(-35deg)}
+.x-rog .a-h{text-transform:uppercase; letter-spacing:.08em; font-size:13px}
+.x-rog .a-btn,.x-rog .a-seg span,.x-rog .a-seg{border-radius:2px}
+.x-rog .rog-grade{display:grid; grid-template-columns:88px 1fr; gap:10px; align-items:center}
+.x-rog .barra-tel{height:8px; background:repeating-linear-gradient(90deg,var(--c) 0 6px,transparent 6px 9px); opacity:.9}
+.x-rog .barra-tel.vazia{background:repeating-linear-gradient(90deg,var(--a-linha) 0 6px,transparent 6px 9px)}
+.x-rog .a-menu{display:flex; gap:10px; font:600 10.5px var(--a-corpo); letter-spacing:.08em; color:var(--a-tinta3); flex-wrap:wrap}
+.x-rog .a-menu .on{color:var(--a-tinta); border-bottom:2px solid var(--a-acento)}
+/* ---- Constelação de rede ---- */
+.x-const{background:radial-gradient(ellipse at 50% 45%,rgba(31,95,255,.28),transparent 62%),linear-gradient(180deg,#020714,#06122a)}
+.x-const .a-topo{background:rgba(9,18,38,.92); backdrop-filter:blur(8px)}
+.x-const .pilulas{display:flex; flex-wrap:wrap; gap:6px}
+.x-const .pilula{font-size:11px; padding:4px 10px; border-radius:99px; color:var(--a-tinta); background:rgba(15,29,59,.55); border:1px solid rgba(53,201,216,.35); box-shadow:0 0 14px -4px rgba(36,200,255,.55); backdrop-filter:blur(6px)}
+.x-const svg{width:100%; max-width:520px; height:auto; display:block; margin:0 auto}
+/* ---- Chat, Cipher e PRIVA ---- */
+.x-chat{background-image:linear-gradient(var(--a-grade) 1px,transparent 1px),linear-gradient(90deg,var(--a-grade) 1px,transparent 1px),var(--a-brilho); background-size:22px 22px,22px 22px,auto}
+.x-chat .a-topo{background:var(--a-carta2)}
+.x-chat .a-marca{font:400 15px var(--a-titulo); background:transparent; color:var(--a-acento); border:1px solid var(--a-acento)}
+.x-chat .a-cartao{border-top:1px solid var(--a-acento); box-shadow:0 -6px 18px -12px var(--a-acento)}
+.x-chat .a-cartao::before{display:none}
+.x-chat .a-h{font-weight:400; font-family:var(--a-titulo)}
+.x-chat .a-corpo{font-weight:300}
+/* ---- Marca do Governo do Ceará ---- */
+.x-gov .grafismo{display:flex; height:6px}
+.x-gov .grafismo i{flex:1; background:var(--c)}
+.x-gov .a-p{font-family:var(--a-texto)}
+/* ---- Visualização 3D (dani) ---- */
+.estados{display:flex; gap:14px; flex-wrap:wrap; align-items:flex-end}
+.estados figure{margin:0; text-align:center; font-size:11px; color:var(--a-tinta3)}
+.estados svg{display:block; margin:0 auto 4px}
+/* ---- Slides (apresenta) ---- */
+.slides{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:14px}
+.slide{aspect-ratio:16/9; background:var(--s-fundo); color:var(--s-texto); border-radius:8px; border:1px solid var(--linha); padding:5% 6%; display:flex; flex-direction:column; gap:6%; font-family:"IBM Plex Sans",sans-serif; overflow:hidden; position:relative}
+.slide .s-tit{font:600 clamp(15px,1.7vw,20px)/1.15 var(--s-titulo); color:var(--s-texto); border-left:4px solid var(--s-acento); padding-left:8px}
+.slide .s-sub{font-size:11px; color:var(--s-texto-2)}
+.slide .s-grade{display:grid; grid-template-columns:1fr 1fr; gap:8px; flex:1}
+.slide .s-card{background:var(--s-superficie); border:1px solid var(--s-borda); border-radius:6px; padding:6px 8px; font-size:10.5px; color:var(--s-texto-2)}
+.slide .s-card b{display:block; color:var(--s-texto); font:600 15px "IBM Plex Mono",monospace}
+.slide .s-pontos{display:flex; gap:5px; margin-top:4px}
+.slide .s-pontos i{width:10px; height:10px; border-radius:50%; background:var(--c)}
+.slide .s-nome{position:absolute; right:8px; bottom:6px; font:500 10px "IBM Plex Mono",monospace; color:var(--s-texto-2)}
+@media (max-width:560px){ .topo .tit small{display:none} .x-hub.lateral .a-miolo{grid-template-columns:1fr} .x-hub .a-lado{display:flex; overflow-x:auto; border-right:0; border-bottom:1px solid var(--a-linha)} }
+</style>
+</head>
+<body>
+<header class="topo">
+  <span class="marca" aria-hidden="true">P</span>
+  <div class="tit"><h1>Amostras do design system</h1><small>Papel e Tinta, variantes registradas e visuais fora do padrão</small></div>
+  <div class="acoes">
+    <span class="selo"><span class="pt" style="--cor:var(--musgo)"></span><span id="contagem">—</span></span>
+    <button class="btn" id="btn-tema" type="button" data-tip="Alterna a página entre os temas claro e escuro e guarda a escolha neste navegador. As amostras de cada design mostram seus próprios temas, lado a lado, independentemente desta escolha.">Tema</button>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <p>Cada bloco abaixo é um design registrado nos documentos de design (<span class="mono">design-system.md</span> e BPCI <span class="mono">DSN-0001</span>/<span class="mono">DSN-0002</span>). Para cada um: os sistemas em que é aplicado, as diferenças em relação à base, a tipografia, as cores (com token e valor) e uma amostra dos componentes renderizada com os valores do próprio design. Ao final, os sistemas fora do padrão, com os valores extraídos do código, e o índice Sistema → Design.</p>
+    <nav class="indice" id="indice" aria-label="Índice dos designs"></nav>
+  </section>
+  <div id="designs"></div>
+  <section class="bloco" id="indice-sistemas" style="--acento:var(--ardosia)">
+    <header><h2>Índice: sistema → design</h2><span class="legenda">Pastas de ~/Documentos/GitHub com interface</span></header>
+    <div class="cores-wrap"><table class="indice-final"><thead><tr><th>Sistema</th><th>Design</th><th>Situação</th></tr></thead><tbody id="tab-indice"></tbody></table></div>
+  </section>
+  <p class="tenue" style="font-size:12px">Fontes: <span class="mono">design-system.md</span> (histórico até 10/12/2026), BPCI DSN-0001 e DSN-0002, <span class="mono">priva/docs/adr/0017</span> e os arquivos de tokens de cada projeto. Marcas e logotipos oficiais não são reproduzidos nas amostras, apenas descritos.</p>
+</main>
+<span class="rodape-ver" data-tip-t="Versão da página" data-tip="Formato: V-DDMMAAAA-HHMM
+Data e hora da publicação, horário de Fortaleza">V-10122026-1342</span>
+
+<script>
+/* ======================= Dados dos designs ======================= */
+const PLEX = { corpo:'"IBM Plex Sans",sans-serif', titulo:'"IBM Plex Serif",serif', mono:'"IBM Plex Mono",monospace' };
+
+/* Tema da amostra: valores mapeados para os papéis genéricos (--a-*) */
+const BASE_CLARO = { nome:"Claro", fundo:"#f3f1ec", carta:"#fffefc", carta2:"#faf8f4", tinta:"#1c1f23", tinta2:"#4a5058", tinta3:"#737a83", linha:"#d9d4cb", acento:"#3f4750", sobre:"#fffefc", raio:"12px", raioP:"7px", ...PLEX,
+  etqs:[["concluído","#4c6847"],["alerta","#867123"],["risco","#8b3a3a"],["análise","#3f5c78"]], cartoes:["#3f5c78","#4c6847"] };
+const BASE_ESCURO = { nome:"Escuro", fundo:"#14171b", carta:"#1f242a", carta2:"#242a31", tinta:"#e9e6e0", tinta2:"#bab5ac", tinta3:"#8d949d", linha:"#2e343b", acento:"#9fa9b4", sobre:"#1f242a", raio:"12px", raioP:"7px", ...PLEX,
+  etqs:[["concluído","#87ab7f"],["alerta","#c0aa4e"],["risco","#cf7d7d"],["análise","#7ba3c8"]], cartoes:["#7ba3c8","#87ab7f"], sombra:"0 1px 1px rgba(0,0,0,.4),0 10px 26px -18px rgba(0,0,0,.8)" };
+
+const DESIGNS = [
+{
+  id:"papel-e-tinta", grupo:"Padrão", nome:"Papel e Tinta", rotulo:"Base · referência", cor:"var(--grafite)", inicial:"P",
+  registro:"design-system.md §1–§8 · BPCI DSN-0001 · tokens.css",
+  resumo:"Documento técnico, não painel de marketing: papel claro, tinta escura, cor só onde carrega significado, IBM Plex, claro e escuro desde o início e dicas com fórmula em todo valor calculado.",
+  sistemas:[["saneamento","referência, origem dos tokens"],["Biblioteca (BPCI)"],["HUB-SEJUD"],["PRODUZ"],["DISTRIBUI"],["Monta-PJE"],["pausa"],["tcs"],["msx-games"],["seplag-entregas-mapp","tokens-base hoje; variante do Governo registrada"],["design-system"]],
+  diferencas:["Corpo 14 px / 1,55; h1 19, h2 17, h3 15, h4 13,5 px; mínimo 11 px","Raios 12 px (blocos) e 7 px (botões, campos, abas, dicas); pílula 99 px","Acento por contexto: --acento por aba ou módulo","Séries de gráfico: ardósia, musgo, latão, ferrugem, petróleo, ameixa, ocre, sépia; carmim só para série negativa","Letra dos gráficos (DSN-0001): SVG com max-width 1,15 × w; meia coluna em w=560 com letra 14","Moeda R$ 1.234,56; datas dd/mm/aaaa; Mono tabular à direita"],
+  tipos:[["Corpo","IBM Plex Sans 400, 14 px","Texto corrente e rótulos",'"IBM Plex Sans"'],["Títulos","IBM Plex Serif 600, −0,01em","Relatório de execução",'"IBM Plex Serif"'],["Números e código","IBM Plex Mono + tabular-nums","R$ 1.234.567,89",'"IBM Plex Mono"']],
+  cores:[
+    ["--papel","#f3f1ec","#14171b","Fundo da página"],["--papel-2","#e9e6e0","#1a1e23","Hover, rodapé de tabela"],["--carta","#fffefc","#1f242a","Blocos, cartões, cabeçalho"],["--carta-2","#faf8f4","#242a31","Cabeçalho de tabela, selos"],
+    ["--tinta","#1c1f23","#e9e6e0","Texto principal"],["--tinta-2","#4a5058","#bab5ac","Texto secundário"],["--tinta-3","#737a83","#8d949d","Legendas (claro: 3,84:1 sobre papel)"],["--linha","#d9d4cb","#2e343b","Bordas"],["--linha-forte","#c1bab0","#3e454e","Hover, totais"],
+    ["--grafite","#3f4750","#9fa9b4","Acento padrão, botão primário"],["--latao","#8d7130","#c4a45e","Destaque nobre, marca (claro: 4,10:1)"],["--musgo","#4c6847","#87ab7f","Sucesso (--ok)"],["--ardosia","#3f5c78","#7ba3c8","Links, foco (--link)"],["--ferrugem","#8a5240","#c68a74","Atenção moderada"],["--ameixa","#655070","#ab92b8","Categoria auxiliar"],["--ocre","#867123","#c0aa4e","Alerta (claro: 4,23:1)"],["--carmim","#8b3a3a","#cf7d7d","Risco, erro (--risco)"],["--petroleo","#2f5f61","#64a7a9","Categoria auxiliar, água"],["--sepia","#6f5a43","#c0a281","Decisão, histórico"]],
+  temas:[BASE_CLARO, BASE_ESCURO]
+},
+{
+  id:"arquitetura", grupo:"Variantes registradas", nome:"Arquitetura", rotulo:"Variante", cor:"#A07F4B", inicial:"A", extra:"arq",
+  registro:"design-system.md §9 · modulus/assets/base.css",
+  resumo:"Memoriais e plantas: tokens em inglês, corpo 16 px, títulos em Plex Serif 500, cabeçalho em vidro e tokens próprios de planta. Escuro azul-petróleo com acentos saturados.",
+  sistemas:[["modulus"],["plantas","norte sempre para cima; banhos acessíveis (NBR 9050)"]],
+  diferencas:["Nomes em inglês: --bg, --ink, --brass, --moss, --patina, --slate, --rust, --steel, --graphite, --plum","Tokens de planta: --suite-*, --social-*, --apoio-*, --win, --door, --struct-*","Escuro azul-petróleo #0F2840 com acentos saturados","Títulos Plex Serif 500; h1 clamp(28px, 5vw, 42px); corpo 16 px / 1,65","Raio 14 px; botões 10 px; cabeçalho em vidro (backdrop-filter)"],
+  tipos:[["Corpo","IBM Plex Sans 400, 16 px / 1,65","Memorial descritivo",'"IBM Plex Sans"'],["Títulos","IBM Plex Serif 500","Planta do pavimento tipo",'"IBM Plex Serif"',500]],
+  cores:[["--bg","#EEF0F1","#0F2840","Fundo"],["--surface-2","#FFFFFF","#1B4160","Cartões"],["--ink","#1E2430","#EAF2ED","Texto"],["--ink-3","#7B828C","#8FB3AD","Legendas"],["--line","#D5D9DD","#2A6470","Bordas"],["--brass","#A07F4B","#F2BE5C","Marca, porta"],["--moss","#5F7350","#A9D98A","Recuo, vegetação"],["--patina","#4E7A74","#6BC7B6","Suítes"],["--slate","#5E6386","#C7A8F0","Área social"],["--rust","#9A5B45","#F59E85","Torre"],["--steel","#4C6E8F","#7EC9F2","Foco, fluxo"],["--graphite","#3A3F47","#DCEAE5","Marca, botão ativo"],["--plum","#7A5470","#EBA9D4","Categoria"],["--suite-f","#E3EEEC","#244E61","Preenchimento: suíte"],["--social-f","#E7E7F0","#34486B","Preenchimento: social"],["--apoio-f","#ECECE8","#304F64","Preenchimento: apoio"],["--win","#3E6A92","#7EC9F2","Janela"],["--door","#A07F4B","#F2BE5C","Porta"],["--struct-f","#DCDDD9","#2E4C61","Estrutura"]],
+  temas:[
+    { nome:"Claro", fundo:"#EEF0F1", carta:"#FFFFFF", carta2:"#F6F7F8", tinta:"#1E2430", tinta2:"#4A515C", tinta3:"#7B828C", linha:"#D5D9DD", acento:"#3A3F47", sobre:"#FFFFFF", raio:"14px", raioP:"10px", corpo:PLEX.corpo, titulo:PLEX.titulo, mono:PLEX.mono, peso:500,
+      vars:{"--a-grafite":"#3A3F47","--a-brass":"#A07F4B"}, etqs:[["suíte","#4E7A74"],["social","#5E6386"],["apoio","#77776F"],["torre","#9A5B45"]], cartoes:["#4C6E8F","#5F7350"],
+      planta:{suiteF:"#E3EEEC",suiteS:"#4E7A74",socialF:"#E7E7F0",socialS:"#5E6386",apoioF:"#ECECE8",apoioS:"#77776F",win:"#3E6A92",door:"#A07F4B",struct:"#6F716C",ink:"#1E2430"} },
+    { nome:"Escuro", fundo:"#0F2840", carta:"#1B4160", carta2:"#14334E", tinta:"#EAF2ED", tinta2:"#B2CCC6", tinta3:"#8FB3AD", linha:"#2A6470", acento:"#DCEAE5", sobre:"#0F2840", raio:"14px", raioP:"10px", corpo:PLEX.corpo, titulo:PLEX.titulo, mono:PLEX.mono, peso:500,
+      vars:{"--a-grafite":"#DCEAE5","--a-brass":"#F2BE5C"}, etqs:[["suíte","#6BC7B6"],["social","#C7A8F0"],["apoio","#B2CCC6"],["torre","#F59E85"]], cartoes:["#7EC9F2","#A9D98A"], sombra:"0 1px 2px rgba(4,14,24,.35),0 8px 24px rgba(4,14,24,.3)",
+      planta:{suiteF:"#244E61",suiteS:"#6BC7B6",socialF:"#34486B",socialS:"#C7A8F0",apoioF:"#304F64",apoioS:"#B2CCC6",win:"#7EC9F2",door:"#F2BE5C",struct:"#A7BDB8",ink:"#EAF2ED"} }]
+},
+{
+  id:"slides", grupo:"Variantes registradas", nome:"Slides", rotulo:"Variante", cor:"#a07a3c", inicial:"S", tipoAmostra:"slides",
+  registro:"design-system.md §9 · apresenta/temas/*.js",
+  resumo:"Quatro temas de apresentação com variáveis --s-*. Marfim e Nanquim usam latão e musgo; corpo ≥ 28 px em 1920 × 1080.",
+  sistemas:[["apresenta"],["HUB-SEJUD","5 apresentações autocontidas em apresentacoes/ (usam os tokens-base)"]],
+  diferencas:["Variáveis próprias --s-fundo, --s-superficie, --s-texto, --s-borda, --s-acento, --s-acento-2, --s-grafico-1…6","Aurora e Marfim claros; Grafite e Nanquim escuros","Marfim e Nanquim: títulos em IBM Plex Serif; Aurora e Grafite: títulos em Plex Sans 600","Corpo ≥ 28 px em 1920 × 1080; acento decorativo (faixas, marcadores, bordas)"],
+  tipos:[["Títulos (Marfim, Nanquim)","IBM Plex Serif 600","Panorama do exercício",'"IBM Plex Serif"'],["Títulos (Aurora, Grafite)","IBM Plex Sans 600","Panorama do exercício",'"IBM Plex Sans"']],
+  cores:[["--s-fundo (Aurora)","#f5f7fb","—","Claro"],["--s-acento (Aurora)","#6a9fcc","—","Decorativo"],["--s-fundo (Marfim)","#f7f3ea","—","Claro quente"],["--s-acento (Marfim)","#a07a3c","—","Latão"],["--s-acento-2 (Marfim)","#5f7050","—","Musgo"],["--s-fundo (Grafite)","—","#0d1116","Escuro"],["--s-acento (Grafite)","—","#6a9fcc","Decorativo"],["--s-fundo (Nanquim)","—","#121412","Escuro"],["--s-acento (Nanquim)","—","#c9a45c","Latão claro"],["--s-acento-2 (Nanquim)","—","#8fa37a","Musgo claro"]],
+  slides:[
+    {nome:"Aurora", titulo:'"IBM Plex Sans"', v:{fundo:"#f5f7fb",superficie:"#ffffff",texto:"#1e293b","texto-2":"#475569",borda:"#cbd5e1",acento:"#6a9fcc"}, pts:["#3f7a55","#a45f19","#b54a32","#4b607c"]},
+    {nome:"Marfim", titulo:'"IBM Plex Serif"', v:{fundo:"#f7f3ea",superficie:"#fffdf8",texto:"#1f2328","texto-2":"#55504a",borda:"#d8ccb4",acento:"#a07a3c"}, pts:["#4f6b3f","#9a5f1c","#9c3f2e","#5f7050"]},
+    {nome:"Grafite", titulo:'"IBM Plex Sans"', v:{fundo:"#0d1116",superficie:"#1a2029",texto:"#ebe7e4","texto-2":"#9fa4ab",borda:"#3d4550",acento:"#6a9fcc"}, pts:["#5db87a","#e8993a","#e8704f","#4b607c"]},
+    {nome:"Nanquim", titulo:'"IBM Plex Serif"', v:{fundo:"#121412",superficie:"#1f231f",texto:"#efece6","texto-2":"#b5b0a5",borda:"#3a4038",acento:"#c9a45c"}, pts:["#8fa37a","#d9a35a","#d08b6a","#c9a45c"]}]
+},
+{
+  id:"dani", grupo:"Variantes registradas", nome:"Visualização 3D", rotulo:"Variante", cor:"var(--latao)", inicial:"D", extra:"3d",
+  registro:"design-system.md §9 · dani/src/estilos/tokens.css",
+  resumo:"A interface usa os tokens-base sem alteração; a cena 3D tem cores próprias de material e três estados construtivos com cores da paleta.",
+  sistemas:[["dani","Construction 4D Studio"]],
+  diferencas:["Interface idêntica à base (tokens.css copiado)","Estados construtivos: --latao (em execução), --musgo (concluído), --tinta-3 translúcido (fantasma)","Materiais da cena 3D fora dos tokens","Segmentos (.segmentos/.seg) vieram deste projeto para a base"],
+  tipos:[["Interface","IBM Plex (igual à base)","Cronograma 4D",'"IBM Plex Sans"']],
+  cores:[["--latao","#8d7130","#c4a45e","Em execução"],["--musgo","#4c6847","#87ab7f","Concluído"],["--tinta-3 (translúcido)","#737a83","#8d949d","Fantasma (a construir)"]],
+  temas:[{...BASE_CLARO, estados:["#8d7130","#4c6847","#737a83"]},{...BASE_ESCURO, estados:["#c4a45e","#87ab7f","#8d949d"]}]
+},
+{
+  id:"governo-ceara", grupo:"Variantes registradas", nome:"Marca do Governo do Ceará", rotulo:"Variante", cor:"#26a737", inicial:"G", extra:"gov",
+  registro:"design-system.md §9 · BPCI DSN-0001 · seplag-emendas/assets/tokens.css",
+  resumo:"Relatórios da Seplag: tokens com as cores do Manual de Identidade Visual do Governo do Ceará 2023-2026; a assinatura oficial (vetor em assets/marca/) entra colorida no claro e negativa no escuro, com mínimo de 30 mm.",
+  sistemas:[["seplag-emendas"],["seplag-entregas-mapp","registrada; o tokens.css ainda é o da base"],["seplag-ppa-loa","tokens da variante, encontrados no código"],["calculo-ad","tokens da variante, encontrados no código"]],
+  divergencia:"O <b>design-system.md</b> diz que as fontes da marca (Kanit e Maitree) <b>não substituem</b> o IBM Plex, mas o <span class=\"mono\">tokens.css</span> de seplag-emendas e de seplag-ppa-loa (desde 03/11/2026) usa <b>Kanit</b> nos títulos e na interface e <b>Maitree</b> nos textos corridos, mantendo IBM Plex Mono nos números. A amostra segue o código; convém atualizar o registro.",
+  diferencas:["Cores do grafismo oficial com os nomes antigos dos tokens (--musgo = #26a737, --ardosia = #2db39e…)","Texto colorido usa color-mix(cor 55%, --contra), porque as cores puras não têm contraste para texto","#465564 (Pantone 7545 C) como --grafite/--marca; #26a737 mantido por pedido explícito","Marca oficial colorida no claro e negativa vazada no escuro; não reproduzida aqui"],
+  tipos:[["Títulos e interface","Kanit (no código)","Monitoramento das Emendas",'"Kanit"',500],["Texto corrido","Maitree (no código)","Execução financeira do período",'"Maitree"',400],["Números","IBM Plex Mono","R$ 12.345.678,90",'"IBM Plex Mono"']],
+  cores:[["--papel","#f3f5f6","#121a21","Fundo"],["--carta","#ffffff","#1b2630","Cartões"],["--tinta","#1f2b34","#e8eef2","Texto"],["--grafite / --marca","#465564","#a9b6c2","Marca, acento"],["--musgo / --verde","#26a737","#26a737","Verde do grafismo"],["--ardosia","#2db39e","#2db39e","Teal do grafismo"],["--latao","#e4a500","#e4a500","Âmbar"],["--ocre / --laranja","#f59c00","#f59c00","Laranja"],["--ferrugem","#e06a0c","#e06a0c","Laranja escuro"],["--carmim","#e94f0e","#f2703d","Vermelho"],["--ameixa","#5db12f","#5db12f","Verde claro"],["--petroleo","#45b16e","#45b16e","Verde-teal"],["--sepia","#46ac33","#46ac33","Verde médio"],["--contra","#14202a","#f1f5f8","Mistura do texto colorido"]],
+  grafismo:["#26a737","#5db12f","#46ac33","#45b16e","#2db39e","#f59c00","#e94f0e","#e06a0c","#e4a500","#fccf05"],
+  temas:[
+    { nome:"Claro", fundo:"#f3f5f6", carta:"#ffffff", carta2:"#f6f8f9", tinta:"#1f2b34", tinta2:"#465564", tinta3:"#6b7783", linha:"#d8dee3", acento:"#465564", sobre:"#ffffff", raio:"12px", raioP:"7px", corpo:'"Kanit",sans-serif', titulo:'"Kanit",sans-serif', mono:PLEX.mono, peso:500, vars:{"--a-texto":'"Maitree",serif'},
+      etqs:[["concluído","color-mix(in srgb,#26a737 55%,#14202a)"],["alerta","color-mix(in srgb,#f59c00 55%,#14202a)"],["risco","color-mix(in srgb,#e94f0e 55%,#14202a)"],["análise","color-mix(in srgb,#2db39e 55%,#14202a)"]], cartoes:["color-mix(in srgb,#2db39e 55%,#14202a)","color-mix(in srgb,#26a737 55%,#14202a)"] },
+    { nome:"Escuro", fundo:"#121a21", carta:"#1b2630", carta2:"#213039", tinta:"#e8eef2", tinta2:"#b8c3cc", tinta3:"#8e9aa5", linha:"#2a3742", acento:"#a9b6c2", sobre:"#121a21", raio:"12px", raioP:"7px", corpo:'"Kanit",sans-serif', titulo:'"Kanit",sans-serif', mono:PLEX.mono, peso:500, vars:{"--a-texto":'"Maitree",serif'}, sombra:"0 1px 1px rgba(0,0,0,.4),0 10px 26px -18px rgba(0,0,0,.8)",
+      etqs:[["concluído","color-mix(in srgb,#26a737 55%,#f1f5f8)"],["alerta","color-mix(in srgb,#f59c00 55%,#f1f5f8)"],["risco","color-mix(in srgb,#f2703d 55%,#f1f5f8)"],["análise","#7fd6c6"]], cartoes:["#7fd6c6","color-mix(in srgb,#26a737 55%,#f1f5f8)"] }]
+},
+{
+  id:"hub-indigo", grupo:"Variantes registradas", nome:"Arquivo único / paleta do hub (índigo)", rotulo:"Variante", cor:"#6366f1", inicial:"H", extra:"hub",
+  registro:"design-system.md §9 · marceloclr.gitlab.io/app/src/ds/seplag.css",
+  resumo:"Paleta índigo do hub marceloclr.gitlab.io (mesmos nomes de tokens, outros valores): barra superior escura com filete em arco-íris, botões e seleção em degradê, cantos de 18/10 px e abas numa coluna lateral.",
+  sistemas:[["diagnostico","registrada: tudo embutido no script, offline, sem carregar fontes"],["marceloclr.gitlab.io","origem da paleta (hub e portal)"]],
+  diferencas:["Barra superior escura (#18214a → #0e1530) com filete arco-íris de 3 px","Botões e seleção em degradê --c1 → --c2 (#4f46e5 → #7c3aed)","Raios 18 px (cartões) e 10 px (botões)","Abas numa coluna lateral à esquerda; faixa rolável no celular","Fontes: Plus Jakarta Sans e JetBrains Mono (no diagnostico, só se já instaladas; pilha com system-ui, Cantarell, Noto Sans)","Títulos em peso 800, −0,3 px"],
+  tipos:[["Corpo e títulos","Plus Jakarta Sans 400/800","Diagnóstico do sistema",'"Plus Jakarta Sans"',800],["Números","JetBrains Mono","127.0.0.1:8737",'"JetBrains Mono"']],
+  cores:[["--papel","#f4f6fb","#0b1022","Fundo"],["--carta","#ffffff","#141c38","Cartões"],["--tinta","#141a2e","#eef1fb","Texto"],["--tinta-3","#7a849c","#8591b3","Legendas"],["--linha","#e1e6f0","#232d52","Bordas"],["--topo","#0e1530","#070b1a","Barra superior"],["--grafite / --acento","#4f46e5","#818cf8","Acento índigo"],["--ardosia","#6366f1","#818cf8","Foco"],["--musgo / --ok","#16a34a","#4ade80","Sucesso"],["--ocre / --alerta","#d97706","#fbbf24","Alerta"],["--carmim / --risco","#dc2626","#f87171","Risco"],["--petroleo","#0f766e","#2dd4bf","Auxiliar"],["--ameixa","#7c3aed","#c4b5fd","Auxiliar, --c2"]],
+  temas:[
+    { nome:"Claro", fundo:"#f4f6fb", carta:"#ffffff", carta2:"#f8fafd", tinta:"#141a2e", tinta2:"#46506a", tinta3:"#7a849c", linha:"#e1e6f0", acento:"#4f46e5", sobre:"#ffffff", raio:"18px", raioP:"10px", corpo:'"Plus Jakarta Sans",sans-serif', titulo:'"Plus Jakarta Sans",sans-serif', mono:'"JetBrains Mono",monospace', peso:800, lateral:true,
+      etqs:[["ok","#16a34a"],["atenção","#b45309"],["crítico","#dc2626"],["info","#4f46e5"]], cartoes:["#4f46e5","#16a34a"], sombra:"0 1px 2px rgba(20,26,46,.06),0 12px 32px -16px rgba(20,26,46,.28)" },
+    { nome:"Escuro", fundo:"#0b1022", carta:"#141c38", carta2:"#18213f", tinta:"#eef1fb", tinta2:"#b7c0dc", tinta3:"#8591b3", linha:"#232d52", acento:"#818cf8", sobre:"#0b1022", raio:"18px", raioP:"10px", corpo:'"Plus Jakarta Sans",sans-serif', titulo:'"Plus Jakarta Sans",sans-serif', mono:'"JetBrains Mono",monospace', peso:800, lateral:true,
+      etqs:[["ok","#4ade80"],["atenção","#fbbf24"],["crítico","#f87171"],["info","#a5b4fc"]], cartoes:["#a5b4fc","#4ade80"], sombra:"0 1px 2px rgba(0,0,0,.4),0 12px 32px -16px rgba(0,0,0,.8)" }]
+},
+{
+  id:"livro", grupo:"Variantes registradas", nome:"Identidade do livro impresso", rotulo:"Variante", cor:"#a9854c", inicial:"B", extra:"livro",
+  registro:"design-system.md §9 · estudobiblico/fonte/downloads.html.j2",
+  resumo:"A página de downloads usa os elementos do próprio PDF: EB Garamond nos títulos, Source Serif 4 no texto e Source Sans 3 na interface, com barra fixa no azul da capa e emblema em dourado.",
+  sistemas:[["estudobiblico","caderno Bíblia e Tradição (página de downloads)"]],
+  diferencas:["Títulos EB Garamond, texto Source Serif 4, interface Source Sans 3 (woff2 locais)","Barra superior fixa no azul da capa com emblema (cruz sobre livro aberto, dourado, num círculo)","Rodapé só com ornamento clássico de fecho (filetes curvos com losango central)","Abas A5 × A4; versões anteriores recolhidas em <details>","Filete das notas e faixa com as cores das 7 etapas","Escuro no azul da capa (#13283f)"],
+  tipos:[["Títulos","EB Garamond 600","Bíblia e Tradição",'"EB Garamond"'],["Texto","Source Serif 4","No princípio era o Verbo",'"Source Serif 4"',400],["Interface","Source Sans 3","Baixar PDF · A5",'"Source Sans 3"',600]],
+  cores:[["--papel","#fbf9f4","#13283f","Fundo"],["--carta","#ffffff","#1a3352","Cartões"],["--creme","#f4eedf","#20395a","Notas, áreas recuadas"],["--tinta","#1c1a17","#f1e9d8","Texto"],["--tinta-2","#554a3c","#cdbfa6","Secundário"],["--azul (capa)","#17324d","#f1e4c2","Barra, botões"],["--capa","#13283f","#0d1d2f","Fundo da barra"],["--dourado","#a9854c","#c99a5b","Emblema, filetes"],["--ouro","#7a4a1c","#e2b77a","Hover dos botões"],["--marrom","#6e3f14","#e2b77a","Destaques"],["--linha","#e3d9c8","#2c4a6b","Bordas"]],
+  temas:[
+    { nome:"Claro", fundo:"#fbf9f4", carta:"#ffffff", carta2:"#f4eedf", tinta:"#1c1a17", tinta2:"#554a3c", tinta3:"#6f6455", linha:"#e3d9c8", acento:"#17324d", sobre:"#fbf6ea", raio:"10px", raioP:"6px", corpo:'"Source Sans 3",sans-serif', titulo:'"EB Garamond",serif', mono:PLEX.mono, peso:600,
+      vars:{"--a-capa":"#13283f","--a-barra-texto":"#f1e4c2","--a-dourado":"#a9854c","--a-texto":'"Source Serif 4",serif'}, etqs:[["A5","#17324d"],["A4","#6e3f14"],["gráfica","#7a4a1c"]], cartoes:["#17324d","#6e3f14"] },
+    { nome:"Escuro", fundo:"#13283f", carta:"#1a3352", carta2:"#20395a", tinta:"#f1e9d8", tinta2:"#cdbfa6", tinta3:"#b3a68f", linha:"#2c4a6b", acento:"#e2b77a", sobre:"#13283f", raio:"10px", raioP:"6px", corpo:'"Source Sans 3",sans-serif', titulo:'"EB Garamond",serif', mono:PLEX.mono, peso:600,
+      vars:{"--a-capa":"#0d1d2f","--a-barra-texto":"#f1e4c2","--a-dourado":"#c99a5b","--a-texto":'"Source Serif 4",serif'}, etqs:[["A5","#f1e4c2"],["A4","#e2b77a"],["gráfica","#c99a5b"]], cartoes:["#f1e4c2","#e2b77a"], sombra:"0 1px 2px rgba(0,0,0,.25),0 4px 14px rgba(0,0,0,.2)" }]
+},
+{
+  id:"rog", grupo:"Variantes registradas", nome:"Telemetria ROG", rotulo:"Variante", cor:"#FF003C", inicial:"T", extra:"rog",
+  registro:"design-system.md §9 · Thinkpad-monitor/linux/web/app.css",
+  resumo:"Pedido explícito do usuário, inspirado em painéis de telemetria de jogos, sem logotipos nem marcas: cartões chanfrados, filete diagonal vermelho, medidores de 270° e barras tracejadas.",
+  sistemas:[["Thinkpad-monitor","linux/ e windows/; o indicador da barra do GNOME usa a mesma paleta"]],
+  diferencas:["Três temas: ROG Dark (padrão), escuro discreto e claro","Acento vermelho #FF003C / #D60032, personalizável","Estados: normal #36D399, atenção #FFC857, crítico #FF4655, informativo #39A9FF","Cartões com cantos chanfrados (clip-path) e filete diagonal no cabeçalho","Medidores circulares de 270° com marcações; barras tracejadas de telemetria","Menu lateral em inglês (OVERVIEW, CPU PERFORMANCE…) com descrições em pt-BR","Sem carregar fontes: pilha IBM Plex Sans, Inter, Cantarell, system-ui; mantém dicas, foco e versão"],
+  tipos:[["Interface","IBM Plex Sans (se instalada)","CPU PERFORMANCE",'"IBM Plex Sans"',600],["Números","IBM Plex Mono (se instalada)","72 °C · 3.240 RPM",'"IBM Plex Mono"']],
+  cores:[["--fundo","#EEF0F3","#101114","Fundo (claro × ROG Dark)"],["--fundo-2","#E4E7EB","#181A20","Áreas recuadas"],["--cartao","#FFFFFF","#20232B","Cartões"],["--elevado","#F5F6F8","#282C35","Elevado"],["--linha","#D7DBE1","#2F333D","Bordas"],["--texto","#15171C","#F2F3F5","Texto"],["--texto-2","#545A66","#969BA6","Secundário"],["--acento","#D60032","#FF003C","Acento vermelho"],["--ok","#0E8A5F","#36D399","Normal"],["--atencao","#A86A00","#FFC857","Atenção"],["--critico","#D3172A","#FF4655","Crítico"],["--info","#1268B3","#39A9FF","Informativo"]],
+  temas:[
+    { nome:"ROG Dark (padrão)", fundo:"#101114", carta:"#20232B", carta2:"#181A20", tinta:"#F2F3F5", tinta2:"#969BA6", tinta3:"#969BA6", linha:"#2F333D", acento:"#FF003C", sobre:"#FFFFFF", raio:"0", raioP:"2px", corpo:'"IBM Plex Sans",Inter,Cantarell,system-ui,sans-serif', titulo:'"IBM Plex Sans",Inter,system-ui,sans-serif', mono:PLEX.mono, peso:600,
+      etqs:[["normal","#36D399"],["atenção","#FFC857"],["crítico","#FF4655"],["info","#39A9FF"]], cartoes:["#FF003C","#36D399"], sombra:"none", rog:true },
+    { nome:"Claro", fundo:"#EEF0F3", carta:"#FFFFFF", carta2:"#F5F6F8", tinta:"#15171C", tinta2:"#545A66", tinta3:"#545A66", linha:"#D7DBE1", acento:"#D60032", sobre:"#FFFFFF", raio:"0", raioP:"2px", corpo:'"IBM Plex Sans",Inter,Cantarell,system-ui,sans-serif', titulo:'"IBM Plex Sans",Inter,system-ui,sans-serif', mono:PLEX.mono, peso:600,
+      etqs:[["normal","#0E8A5F"],["atenção","#A86A00"],["crítico","#D3172A"],["info","#1268B3"]], cartoes:["#D60032","#0E8A5F"], sombra:"none", rog:true }]
+},
+{
+  id:"constelacao", grupo:"Variantes registradas", nome:"Constelação de rede", rotulo:"Variante", cor:"#24C8FF", inicial:"C", extra:"const",
+  registro:"design-system.md §9 · br-strat-intel/index.html",
+  resumo:"Escuro único, a partir de três imagens de referência e da estrutura do sys-comm: marinho com brilho radial azul, nós luminosos em ciano e branco, tamanho do nó proporcional ao grau e pílulas de vidro.",
+  sistemas:[["br-strat-intel","PROJ-0021"]],
+  diferencas:["Só tema escuro: marinho #020714 / #06122a com brilho radial #1f5fff no centro do mapa","Nós em ciano #24C8FF / #35c9d8 e branco #e8f7ff com halo; tamanho ∝ grau; duas camadas de profundidade","Acento por camada: rede ciano, transporte latão, cabos ardósia, contexto petróleo","Componentes do sys-comm: #painel recolhível, .topo, .selo, .comandos, .bloco, #dica, #aviso, .chave","Pílulas flutuantes com brilho e vidro (backdrop-filter); textos técnicos do mapa com aria-hidden","Não carrega fontes (IBM Plex só se instalada); contraste ≥ 4,5:1, 360 px e versão no canto"],
+  tipos:[["Interface","IBM Plex Sans (se instalada)","Backbone nacional",'"IBM Plex Sans"',600],["Dados no mapa","Mono","AS28571 · 100 Gb/s",'"IBM Plex Mono"']],
+  cores:[["--noite","—","#020714","Fundo"],["--carta","—","rgba(9,18,38,.92)","Painéis"],["--carta-2","—","#0f1d3b","Áreas recuadas"],["--linha","—","#1e2f52","Bordas"],["--tinta","—","#e6ecf7","Texto"],["--tinta-2","—","#b4c0d6","Secundário"],["--ciano","—","#35c9d8","Camada de rede"],["--no","—","#e8f7ff","Nó luminoso"],["--latao","—","#c4a45e","Transporte"],["--ardosia","—","#7ba3c8","Cabos"],["--petroleo","—","#64a7a9","Contexto"],["--ambar","—","#FFB547","Atenção"],["--vermelho","—","#FF5268","Risco"]],
+  temas:[{ nome:"Escuro (único)", fundo:"transparent", carta:"rgba(9,18,38,.92)", carta2:"#0f1d3b", tinta:"#e6ecf7", tinta2:"#b4c0d6", tinta3:"#8495b3", linha:"#1e2f52", acento:"#35c9d8", sobre:"#020714", raio:"12px", raioP:"7px", corpo:'"IBM Plex Sans",system-ui,sans-serif', titulo:'"IBM Plex Sans",system-ui,sans-serif', mono:PLEX.mono, peso:600,
+    etqs:[["rede","#35c9d8"],["transporte","#c4a45e"],["cabos","#7ba3c8"],["contexto","#64a7a9"]], cartoes:["#35c9d8","#c4a45e"], sombra:"0 0 24px -12px rgba(36,200,255,.5)", constelacao:true }]
+},
+{
+  id:"chat-cipher-priva", grupo:"Registro na BPCI", nome:"Chat, Cipher e PRIVA", rotulo:"DSN-0002", cor:"#35c9d8", inicial:"鍵", extra:"chat",
+  registro:"BPCI DSN-0002 · priva/docs/adr/0017-design-chat-cipher.md · priva/fonte/estilo/tema.css",
+  resumo:"Tema escuro ciano com grade sutil e cartões com linha luminosa no topo; tema claro harmonizado com contraste AA. O ciano une Chat e Cipher; a lavanda #7783c4 é só do Cipher.",
+  sistemas:[["sys-comm · Chat","PROJ-0004"],["sys-comm · Cipher","PROJ-0005 (lavanda própria)"],["priva","escuro por padrão"],["protus","paleta #04080a encontrada no código"],["shogi","paleta #04080a encontrada no código"]],
+  diferencas:["Escuro: fundo #04080a com grade ciano sutil; painéis #0a141a / #0d1a20; linhas #16303a / #1f4652","Destaque ciano #35c9d8 (#5fdcea, #1c7884); aviso #c8a25a, ok #58b98e, perigo #c96b6b","Claro harmonizado: fundo #eef5f6, cartões brancos, linhas #cfe1e5, texto #0d2a30, destaque #0e7c89 (AA)","Letras finas sem fonte embutida: Yu Gothic UI Light, Hiragino, Noto Sans; títulos em Mincho","Marca: selo 鍵; raios 10 / 14 px e controles de 40 px"],
+  tipos:[["Interface (fina)","Yu Gothic UI Light / Hiragino / Noto Sans JP","Mensagens cifradas",'"Yu Gothic UI Light","Yu Gothic UI","Hiragino Sans","Noto Sans JP",system-ui',300],["Títulos","Yu Mincho / Hiragino Mincho / Noto Serif JP","Cofre",'"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif',400],["Números","ui-monospace, Cascadia Code, Consolas","7F3A·91C2",'ui-monospace,"Cascadia Code",Consolas,monospace']],
+  cores:[["--fundo","#eef5f6","#04080a","Fundo com grade"],["--painel","#ffffff","#0a141a","Painéis"],["--painel-2","#f6fbfb","#0d1a20","Painéis recuados"],["--linha","#cfe1e5","#16303a","Bordas"],["--linha-2","#b4cfd5","#1f4652","Bordas fortes"],["--texto","#0d2a30","#cfe3e7","Texto"],["--apoio","#4d6a70","#6c8d94","Secundário"],["--destaque","#0e7c89","#35c9d8","Ciano (Chat e Cipher)"],["--ok","#2f7a57","#58b98e","Sucesso"],["--aviso","#8a6416","#c8a25a","Aviso"],["--perigo","#a63d3d","#c96b6b","Perigo"],["lavanda (Cipher)","—","#7783c4","Só no Cipher"]],
+  temas:[
+    { nome:"Escuro (padrão)", fundo:"#04080a", carta:"#0a141a", carta2:"#0d1a20", tinta:"#cfe3e7", tinta2:"#6c8d94", tinta3:"#6c8d94", linha:"#16303a", acento:"#35c9d8", sobre:"#031014", raio:"14px", raioP:"10px", corpo:'"Yu Gothic UI Light","Yu Gothic UI","Hiragino Sans","Noto Sans JP",system-ui,sans-serif', titulo:'"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif', mono:'ui-monospace,"Cascadia Code",Consolas,monospace', peso:400,
+      vars:{"--a-grade":"rgba(53,201,216,.05)","--a-brilho":"radial-gradient(ellipse at 50% 0%,#0b2026,#04080a 70%)"}, etqs:[["ok","#58b98e"],["aviso","#c8a25a"],["perigo","#c96b6b"],["Cipher","#7783c4"]], cartoes:["#35c9d8","#58b98e"], sombra:"0 30px 70px -30px rgba(0,0,0,.9)" },
+    { nome:"Claro harmonizado", fundo:"#eef5f6", carta:"#ffffff", carta2:"#f6fbfb", tinta:"#0d2a30", tinta2:"#4d6a70", tinta3:"#4d6a70", linha:"#cfe1e5", acento:"#0e7c89", sobre:"#ffffff", raio:"14px", raioP:"10px", corpo:'"Yu Gothic UI Light","Yu Gothic UI","Hiragino Sans","Noto Sans JP",system-ui,sans-serif', titulo:'"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif', mono:'ui-monospace,"Cascadia Code",Consolas,monospace', peso:400,
+      vars:{"--a-grade":"rgba(14,124,137,.06)","--a-brilho":"radial-gradient(ellipse at 50% 0%,#ffffff,#eef5f6 70%)"}, etqs:[["ok","#2f7a57"],["aviso","#8a6416"],["perigo","#a63d3d"],["Cipher","#5a64a8"]], cartoes:["#0e7c89","#2f7a57"], sombra:"0 20px 50px -30px rgba(13,42,48,.35)" }]
+},
+
+/* ---------------- Fora do padrão (sem registro) ---------------- */
+{
+  id:"seplag", grupo:"Fora do padrão (não registrado)", fora:true, nome:"seplag e seplag2", rotulo:"Não registrado", cor:"#6366f1", inicial:"S", extra:"hub",
+  registro:"Extraído de seplag/index.html e seplag2/index.html",
+  resumo:"Os dois portais usam a mesma folha: é a origem da paleta índigo que o hub e o diagnostico adotaram. Não há registro próprio no design-system.md.",
+  sistemas:[["seplag"],["seplag2"]],
+  diferencas:["Plus Jakarta Sans (400–800) e JetBrains Mono, carregadas do Google Fonts","Tokens com nomes próprios: --fundo, --carta, --tinta, --topo, --foco, --ok, --erro, --alerta","Barra superior escura com filete arco-íris; cartões com capa em degradê --c1/--c2 por sistema","Raios mais usados: 12 px, 999 px (pílulas), 8 px"],
+  tipos:[["Corpo e títulos","Plus Jakarta Sans","Portal de Gestão Financeira",'"Plus Jakarta Sans"',800],["Números","JetBrains Mono","2026-12-10",'"JetBrains Mono"']],
+  cores:[["--fundo","#f4f6fb","#0b1022","Fundo"],["--carta","#ffffff","#141c38","Cartões"],["--tinta","#141a2e","#eef1fb","Texto"],["--topo","#0e1530","—","Barra superior"],["--foco","#6366f1","—","Foco"],["--ok","#16a34a","—","Sucesso"],["--alerta","#d97706","—","Alerta"],["--erro","#dc2626","—","Erro"]],
+  temas:[{ nome:"Claro", fundo:"#f4f6fb", carta:"#ffffff", carta2:"#f8fafd", tinta:"#141a2e", tinta2:"#46506a", tinta3:"#7a849c", linha:"#e1e6f0", acento:"#4f46e5", sobre:"#ffffff", raio:"12px", raioP:"8px", corpo:'"Plus Jakarta Sans",sans-serif', titulo:'"Plus Jakarta Sans",sans-serif', mono:'"JetBrains Mono",monospace', peso:800,
+    etqs:[["ok","#16a34a"],["alerta","#b45309"],["erro","#dc2626"]], cartoes:["#4f46e5","#16a34a"] }]
+},
+{
+  id:"sipog", grupo:"Fora do padrão (não registrado)", fora:true, nome:"sipog", rotulo:"Não registrado", cor:"#26a737", inicial:"S",
+  registro:"Extraído de sipog/index.html e sipog/css/styles.css",
+  resumo:"Projeção orçamentária com as cores do Governo do Ceará e as fontes Outfit (interface) e Maitree (texto); temas claro e escuro por data-theme. O design-system.md cita Kanit, mas o código atual usa Outfit e Maitree.",
+  sistemas:[["sipog"],["sipog-cofip","pasta irmã; tem o Manual de Identidade Visual em PDF"]],
+  diferencas:["Fontes: Outfit (interface), Maitree (texto), Arial nos títulos (--ceara-font-title)","Paleta --ceara-* (verdes, teal, laranjas, âmbar, amarelo #fccf05, ink #465564)","Tokens em inglês: --bg, --panel, --panel2, --border, --text, --muted, --accent","Atributo data-theme (não data-tema); raios 6 e 8 px"],
+  tipos:[["Interface","Outfit","Projeção da LOA 2027",'"Outfit"',600],["Texto","Maitree","Despesa empenhada no período",'"Maitree"',400]],
+  cores:[["--bg","#f4f6fa","#0f111a","Fundo"],["--panel","#ffffff","#161924","Painéis"],["--border","#cbd5e1","#2e354f","Bordas"],["--text","#0f172a","#f1f3f9","Texto"],["--accent","#26a737","#55ba63","Acento verde"],["--success","#46ac33","#6ebe5f","Sucesso"],["--warning","#f59c00","#f7b138","Alerta"],["--danger","#e94f0e","#ed7543","Perigo"],["--ceara-ink","#465564","#f1f3f9","Marca"]],
+  temas:[
+    { nome:"Claro", fundo:"#f4f6fa", carta:"#ffffff", carta2:"#f4f6fa", tinta:"#0f172a", tinta2:"#465564", tinta3:"#64748b", linha:"#cbd5e1", acento:"#26a737", sobre:"#ffffff", raio:"8px", raioP:"6px", corpo:'"Outfit",sans-serif', titulo:'"Outfit",sans-serif', mono:'"Outfit",sans-serif', peso:600,
+      etqs:[["ok","#2f7d22"],["alerta","#a86400"],["perigo","#b83a08"]], cartoes:["#1f7f2c","#465564"] },
+    { nome:"Escuro", fundo:"#0f111a", carta:"#161924", carta2:"#1f2336", tinta:"#f1f3f9", tinta2:"#8fa0dd", tinta3:"#8fa0dd", linha:"#2e354f", acento:"#55ba63", sobre:"#0f111a", raio:"8px", raioP:"6px", corpo:'"Outfit",sans-serif', titulo:'"Outfit",sans-serif', mono:'"Outfit",sans-serif', peso:600,
+      etqs:[["ok","#6ebe5f"],["alerta","#f7b138"],["perigo","#ed7543"]], cartoes:["#55ba63","#5bc3b3"], sombra:"0 8px 24px rgba(0,0,0,.4)" }]
+},
+{
+  id:"sys-comm", grupo:"Fora do padrão (não registrado)", fora:true, nome:"sys-comm (painel)", rotulo:"Não registrado", cor:"#7ba3c8", inicial:"S", extra:"const",
+  registro:"Extraído de sys-comm/index.html",
+  resumo:"O painel principal usa fundo noite, cores nomeadas do Papel e Tinta no tom escuro e letra monoespaçada; foi a base estrutural da variante Constelação de rede. Os módulos Chat e Cipher seguem o DSN-0002; a fachada de xadrez não é amostrada.",
+  sistemas:[["sys-comm","painel; Chat e Cipher estão no DSN-0002"],["Fractais-Sec","versão portátil (Go), sem HTML próprio na pasta"]],
+  diferencas:["Fundo --noite #020714; painéis translúcidos rgba(9,18,38,.92)","Cores nomeadas com os valores escuros da base (ardósia, petróleo, ameixa, latão, carmim, sépia)","Pilha monoespaçada: ui-monospace, SFMono-Regular, Menlo, Consolas","Pílulas de 99 px; acento por bloco (--acento: var(--sepia) etc.)"],
+  tipos:[["Interface","ui-monospace, SFMono-Regular, Menlo, Consolas","Controle",'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace',600]],
+  cores:[["--noite","—","#020714","Fundo"],["--carta-2","—","#0f1d3b","Painéis"],["--linha","—","#1e2f52","Bordas"],["--tinta","—","#e6ecf7","Texto"],["--ardosia","—","#7ba3c8","Acento"],["--petroleo","—","#64a7a9","Acento"],["--ameixa","—","#ab92b8","Acento"],["--latao","—","#c4a45e","Acento"],["--carmim","—","#cf7d7d","Risco"],["--sepia","—","#c0a281","Controle"]],
+  temas:[{ nome:"Escuro (único)", fundo:"transparent", carta:"rgba(9,18,38,.92)", carta2:"#0f1d3b", tinta:"#e6ecf7", tinta2:"#b4c0d6", tinta3:"#8495b3", linha:"#1e2f52", acento:"#7ba3c8", sobre:"#020714", raio:"12px", raioP:"7px", corpo:'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace', titulo:'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace', mono:'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace', peso:600,
+    etqs:[["ardósia","#7ba3c8"],["petróleo","#64a7a9"],["latão","#c4a45e"],["sépia","#c0a281"]], cartoes:["#c0a281","#64a7a9"], sombra:"none" }]
+},
+{
+  id:"minutar", grupo:"Fora do padrão (não registrado)", fora:true, nome:"minutar", rotulo:"Não registrado", cor:"#4a7bab", inicial:"M",
+  registro:"Extraído de minutar/index.html",
+  resumo:"Editor de minutas com fontes do sistema (sem carregar fontes), azul institucional e quatro cores de cartão; temas claro e escuro.",
+  sistemas:[["minutar"]],
+  diferencas:["Fontes do sistema: serif Cambria / Palatino; sans system-ui / Segoe UI; mono Cascadia Code / Consolas","Tokens próprios: --fundo, --superficie, --borda, --tinta-fraca, --primaria, --sucesso, --aviso, --perigo","Quatro pares de cartão (--cartao1…4-fundo / -borda): azul, verde, areia, lilás","Raio 6 px; pílulas de 999 px"],
+  tipos:[["Texto da minuta","Cambria / Palatino Linotype","Vistos, relatados e discutidos",'Cambria,"Palatino Linotype","Book Antiqua",serif',400],["Interface","system-ui / Segoe UI","Gerar minuta",'system-ui,"Segoe UI",Roboto,sans-serif',600]],
+  cores:[["--fundo","#f4f5f7","#14181e","Fundo"],["--superficie","#ffffff","#1b2028","Painéis"],["--borda","#d3d7de","#2f3742","Bordas"],["--tinta","#1b2027","#e6e9ee","Texto"],["--primaria","#1f4e79","#7aa7d0","Primária"],["--sucesso","#1d6b4f","#6fbb99","Sucesso"],["--aviso","#8a5a00","#d9a441","Aviso"],["--perigo","#a32f2a","#e08a83","Perigo"],["--cartao1-fundo","#eaf2f8","—","Cartão azul"],["--cartao2-fundo","#eaf5ef","—","Cartão verde"],["--cartao3-fundo","#faf3e6","—","Cartão areia"],["--cartao4-fundo","#f2eef8","—","Cartão lilás"]],
+  temas:[
+    { nome:"Claro", fundo:"#f4f5f7", carta:"#ffffff", carta2:"#eceef1", tinta:"#1b2027", tinta2:"#5b6472", tinta3:"#5b6472", linha:"#d3d7de", acento:"#1f4e79", sobre:"#ffffff", raio:"6px", raioP:"6px", corpo:'system-ui,"Segoe UI",Roboto,sans-serif', titulo:'Cambria,"Palatino Linotype",serif', mono:'ui-monospace,"Cascadia Code",Consolas,monospace', peso:600,
+      etqs:[["sucesso","#1d6b4f"],["aviso","#8a5a00"],["perigo","#a32f2a"]], cartoes:["#1f4e79","#1d6b4f"] },
+    { nome:"Escuro", fundo:"#14181e", carta:"#1b2028", carta2:"#232a34", tinta:"#e6e9ee", tinta2:"#9aa4b2", tinta3:"#9aa4b2", linha:"#2f3742", acento:"#7aa7d0", sobre:"#101419", raio:"6px", raioP:"6px", corpo:'system-ui,"Segoe UI",Roboto,sans-serif', titulo:'Cambria,"Palatino Linotype",serif', mono:'ui-monospace,"Cascadia Code",Consolas,monospace', peso:600,
+      etqs:[["sucesso","#6fbb99"],["aviso","#d9a441"],["perigo","#e08a83"]], cartoes:["#7aa7d0","#6fbb99"], sombra:"0 8px 24px rgba(0,0,0,.4)" }]
+},
+{
+  id:"viagens", grupo:"Fora do padrão (não registrado)", fora:true, nome:"viagens", rotulo:"Não registrado", cor:"#0f7d72", inicial:"V",
+  registro:"Extraído de viagens/index.html",
+  resumo:"Gerador de roteiros com corpo de 13 px em fontes do sistema, uso intenso de Consolas para dados e três acentos (verde-azulado, âmbar, vermelho) mais azul-marinho.",
+  sistemas:[["viagens","Gerador de Roteiros"]],
+  diferencas:["Corpo 13 px com pilha do sistema (-apple-system, Segoe UI, Roboto); Consolas em dados e tabelas","Tokens em inglês: --bg, --ink, --muted, --line, --accent, --accent2, --accent3, --navy, --brown, --olive","Acentos com versão -fill para fundos no escuro","Raios 999 px, 9 px e 3 px"],
+  tipos:[["Interface","-apple-system / Segoe UI / Roboto, 13 px","Roteiro de 9 dias",'-apple-system,"Segoe UI",Roboto,sans-serif',600],["Dados","Consolas","GRU → LIS · 23:40",'Consolas,"SFMono-Regular",Menlo,monospace']],
+  cores:[["--bg","#f6f8fa","#0b1520","Fundo"],["--bg-alt","#ffffff","#101f2e","Painéis"],["--ink","#16232f","#dce8f0","Texto"],["--muted","#55697d","#7fa0b8","Secundário"],["--line","#dde4ea","#22405a","Bordas"],["--accent","#0f7d72","#4fd1c5","Acento"],["--accent2","#9a5b0a","#f2b134","Acento 2"],["--accent3","#c23c40","#ef767a","Acento 3"],["--navy","#35659c","#7fb0e8","Marinho"]],
+  temas:[
+    { nome:"Claro", fundo:"#f6f8fa", carta:"#ffffff", carta2:"#eef2f5", tinta:"#16232f", tinta2:"#55697d", tinta3:"#55697d", linha:"#dde4ea", acento:"#0f7d72", sobre:"#ffffff", raio:"9px", raioP:"3px", corpo:'-apple-system,"Segoe UI",Roboto,sans-serif', titulo:'-apple-system,"Segoe UI",Roboto,sans-serif', mono:'Consolas,"SFMono-Regular",Menlo,monospace', peso:600,
+      etqs:[["voo","#35659c"],["hotel","#9a5b0a"],["alerta","#c23c40"]], cartoes:["#0f7d72","#35659c"] },
+    { nome:"Escuro", fundo:"#0b1520", carta:"#101f2e", carta2:"#0e2130", tinta:"#dce8f0", tinta2:"#7fa0b8", tinta3:"#7fa0b8", linha:"#22405a", acento:"#4fd1c5", sobre:"#0b1520", raio:"9px", raioP:"3px", corpo:'-apple-system,"Segoe UI",Roboto,sans-serif', titulo:'-apple-system,"Segoe UI",Roboto,sans-serif', mono:'Consolas,"SFMono-Regular",Menlo,monospace', peso:600,
+      etqs:[["voo","#7fb0e8"],["hotel","#f2b134"],["alerta","#ef767a"]], cartoes:["#4fd1c5","#7fb0e8"], sombra:"0 8px 24px rgba(0,0,0,.4)" }]
+}];
+
+/* Índice sistema → design (pastas com interface). Situação: "aplicado", "registrado", "encontrado no código", "sem registro". */
+const INDICE = [
+  ["apresenta","Slides","registrado"],["asseplag","—","sem interface própria (prompts e protótipos)"],["Biblioteca","Papel e Tinta","aplicado"],["br-strat-intel","Constelação de rede","registrado"],
+  ["calculo-ad","Marca do Governo do Ceará","encontrado no código (Kanit + tokens da variante)"],["copysec","—","sem registro (WinForms, Inter)"],["dani","Visualização 3D","registrado"],["Dashboarddedespesas","—","sem registro (Inter)"],
+  ["design-system","Papel e Tinta","fonte da verdade"],["diagnostico","Arquivo único / paleta do hub","registrado"],["DISTRIBUI","Papel e Tinta","aplicado"],["estudobiblico","Identidade do livro impresso","registrado"],
+  ["fractal-celeste","—","sem registro (IBM Plex, arte fractal)"],["HUB-SEJUD","Papel e Tinta","aplicado"],["kriptos","—","sem registro (Inter; acento lavanda #7783c4, como o Cipher)"],["marceloclr.gitlab.io","Paleta do hub (índigo) sobre os tokens-base","aplicado"],
+  ["minutar","Fora do padrão","amostrado"],["modulus","Arquitetura","registrado"],["Monta-PJE","Papel e Tinta","aplicado"],["msx-games","Papel e Tinta","aplicado"],
+  ["pausa","Papel e Tinta","aplicado"],["plantas","Arquitetura","registrado"],["priva","Chat, Cipher e PRIVA","registrado (DSN-0002)"],["PRODUZ","Papel e Tinta","aplicado"],
+  ["protus","Chat, Cipher e PRIVA","encontrado no código"],["saneamento","Papel e Tinta","referência"],["seplag","Fora do padrão","amostrado"],["seplag2","Fora do padrão","amostrado"],
+  ["seplag-emendas","Marca do Governo do Ceará","registrado"],["seplag-entregas-mapp","Marca do Governo do Ceará","registrado (código ainda com tokens-base)"],["seplag-ppa-loa","Marca do Governo do Ceará","encontrado no código"],["shogi","Chat, Cipher e PRIVA","encontrado no código"],
+  ["sipog","Fora do padrão","amostrado"],["spg-favoritos","—","sem registro (instalador de favoritos)"],["sys-comm","Fora do padrão (painel) · DSN-0002 (Chat, Cipher)","amostrado / registrado"],["tcs","Papel e Tinta","aplicado"],
+  ["Thinkpad-monitor","Telemetria ROG","registrado"],["viagens","Fora do padrão","amostrado"]
+];
+
+/* ======================= Renderização ======================= */
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+
+function varsDoTema(t){
+  const v = { "--a-fundo":t.fundo, "--a-carta":t.carta, "--a-carta2":t.carta2, "--a-tinta":t.tinta, "--a-tinta2":t.tinta2, "--a-tinta3":t.tinta3,
+    "--a-linha":t.linha, "--a-acento":t.acento, "--a-sobre":t.sobre, "--a-raio":t.raio, "--a-raio-p":t.raioP,
+    "--a-corpo":t.corpo, "--a-titulo":t.titulo, "--a-mono":t.mono, "--a-peso":t.peso || 600, ...(t.vars || {}) };
+  if (t.sombra) v["--a-sombra"] = t.sombra;
+  return Object.entries(v).map(([k,val]) => k + ":" + val).join(";");
+}
+
+function planta(p){
+  return `<svg class="planta" viewBox="0 0 340 150" role="img" aria-label="Planta esquemática com suíte, área social e apoio, norte para cima">
+    <rect x="8" y="8" width="130" height="80" fill="${p.suiteF}" stroke="${p.suiteS}" stroke-width="1.5"/>
+    <rect x="138" y="8" width="130" height="134" fill="${p.socialF}" stroke="${p.socialS}" stroke-width="1.5"/>
+    <rect x="8" y="88" width="130" height="54" fill="${p.apoioF}" stroke="${p.apoioS}" stroke-width="1.5"/>
+    <rect x="4" y="4" width="268" height="142" fill="none" stroke="${p.struct}" stroke-width="4"/>
+    <line x1="40" y1="4" x2="100" y2="4" stroke="${p.win}" stroke-width="4"/><line x1="170" y1="146" x2="236" y2="146" stroke="${p.win}" stroke-width="4"/>
+    <path d="M138 40 v26 a26 26 0 0 0 -26 -26" fill="none" stroke="${p.door}" stroke-width="1.5"/>
+    <text x="16" y="26" font-size="11" fill="${p.ink}" font-family="IBM Plex Sans">Suíte</text>
+    <text x="146" y="26" font-size="11" fill="${p.ink}" font-family="IBM Plex Sans">Estar / jantar</text>
+    <text x="16" y="106" font-size="11" fill="${p.ink}" font-family="IBM Plex Sans">Banho (NBR 9050)</text>
+    <g transform="translate(305 40)" fill="${p.ink}"><path d="M0 -24 L8 4 L0 -2 L-8 4 Z"/><text x="0" y="22" font-size="12" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600">N</text></g>
+  </svg>`;
+}
+
+function medidor(cor, linha, tinta, valor){
+  /* arco de 270°: começa em 135° e varre 270° */
+  const r = 30, cx = 40, cy = 40, ang = (a) => (a - 90) * Math.PI / 180;
+  const pt = (a) => [cx + r * Math.cos(ang(a)), cy + r * Math.sin(ang(a))];
+  const arco = (a0, a1) => { const [x0,y0] = pt(a0), [x1,y1] = pt(a1); return `M${x0.toFixed(1)} ${y0.toFixed(1)} A${r} ${r} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`; };
+  const fim = -135 + 270 * valor / 100;
+  let marcas = ""; for (let i = 0; i <= 10; i++){ const a = -135 + 27 * i, [x0,y0] = [cx + 36*Math.cos(ang(a)), cy + 36*Math.sin(ang(a))], [x1,y1] = [cx + 39*Math.cos(ang(a)), cy + 39*Math.sin(ang(a))]; marcas += `<line x1="${x0.toFixed(1)}" y1="${y0.toFixed(1)}" x2="${x1.toFixed(1)}" y2="${y1.toFixed(1)}" stroke="${linha}" stroke-width="1.2"/>`; }
+  return `<svg width="80" height="80" viewBox="0 0 80 80" role="img" aria-label="Medidor de 270 graus em ${valor}%">${marcas}
+    <path d="${arco(-135,135)}" fill="none" stroke="${linha}" stroke-width="6" stroke-linecap="butt"/>
+    <path d="${arco(-135,fim)}" fill="none" stroke="${cor}" stroke-width="6" stroke-linecap="butt"/>
+    <text x="40" y="44" text-anchor="middle" font-size="15" font-weight="600" fill="${tinta}" font-family="IBM Plex Mono,monospace">${valor}%</text></svg>`;
+}
+
+function constelacao(){
+  const nos = [[40,40,3],[90,22,5],[150,50,8],[210,28,4],[260,62,6],[120,92,4],[190,98,7],[250,110,3],[60,104,5],[300,30,3]];
+  const arestas = [[0,1],[1,2],[2,3],[3,4],[2,5],[2,6],[6,7],[5,8],[6,4],[4,9],[0,8],[5,6]];
+  let s = `<svg viewBox="0 0 330 130" role="img" aria-label="Constelação de nós luminosos ligados por arestas">
+    <defs><radialGradient id="halo"><stop offset="0" stop-color="#24C8FF" stop-opacity=".55"/><stop offset="1" stop-color="#24C8FF" stop-opacity="0"/></radialGradient></defs>`;
+  arestas.forEach(([a,b],i) => { const c = i % 4 === 0 ? "#c4a45e" : "#35c9d8"; s += `<line x1="${nos[a][0]}" y1="${nos[a][1]}" x2="${nos[b][0]}" y2="${nos[b][1]}" stroke="${c}" stroke-opacity=".45" stroke-width="1"/>`; });
+  nos.forEach(([x,y,r]) => { s += `<circle cx="${x}" cy="${y}" r="${r*3}" fill="url(#halo)"/><circle cx="${x}" cy="${y}" r="${r/1.6}" fill="${r > 5 ? "#e8f7ff" : "#24C8FF"}"/>`; });
+  return s + `<text x="8" y="124" font-size="8" fill="#8495b3" font-family="IBM Plex Mono,monospace" aria-hidden="true">AS28571 · 100 Gb/s · BR-SP-01</text></svg>`;
+}
+
+function estados3d(cores){
+  const cubo = (c, op, tr) => `<svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><g fill="${c}" fill-opacity="${op}" stroke="${c}" stroke-dasharray="${tr ? "3 2" : "0"}">
+    <path d="M28 6 L50 18 L28 30 L6 18 Z" fill-opacity="${op*0.7}"/><path d="M6 18 L28 30 L28 52 L6 40 Z"/><path d="M50 18 L28 30 L28 52 L50 40 Z" fill-opacity="${op*0.85}"/></g></svg>`;
+  return `<div class="estados"><figure>${cubo(cores[0], .9)}Em execução<br><span class="mono">--latao</span></figure><figure>${cubo(cores[1], .9)}Concluído<br><span class="mono">--musgo</span></figure><figure>${cubo(cores[2], .25, true)}Fantasma<br><span class="mono">--tinta-3</span></figure></div>`;
+}
+
+function ornamento(cor){
+  return `<svg class="fecho" width="150" height="16" viewBox="0 0 150 16" aria-hidden="true"><g fill="none" stroke="${cor}" stroke-width="1.2"><path d="M4 8 C30 2, 50 14, 66 8"/><path d="M146 8 C120 2, 100 14, 84 8"/></g><path d="M75 2 L81 8 L75 14 L69 8 Z" fill="${cor}"/></svg>`;
+}
+
+function emblema(cor){
+  return `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="${cor}" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v9M8.5 6.5h7"/><path d="M3 15c3-1.6 6-1.6 9 0 3-1.6 6-1.6 9 0v4c-3-1.6-6-1.6-9 0-3-1.6-6-1.6-9 0z"/></g></svg>`;
+}
+
+function amostraUI(d, t){
+  const x = d.extra || "";
+  const etqs = (t.etqs || []).map(([r,c]) => `<span class="a-etq" style="--c:${c}">${esc(r)}</span>`).join(" ");
+  const [c1, c2] = t.cartoes || [t.acento, t.acento];
+  const marca = x === "livro" ? emblema(t.vars["--a-dourado"]) : esc(d.inicial);
+  const chip = x === "arq" ? `<span class="a-chip">Pavimento tipo</span>` : "";
+  const topoExtra = x === "gov" ? `<div class="grafismo" aria-hidden="true">${d.grafismo.map(c => `<i style="--c:${c}"></i>`).join("")}</div>` : "";
+  const rogMenu = t.rog ? `<div class="a-menu"><span class="on">OVERVIEW</span><span>CPU PERFORMANCE</span><span>FANS</span></div>` : "";
+  let especial = "";
+  if (x === "arq") especial = planta(t.planta);
+  if (x === "3d") especial = estados3d(t.estados);
+  if (x === "livro") especial = `<div class="a-nota">Nota do caderno: filete dourado à esquerda, como no PDF impresso.</div>`;
+  if (t.rog) especial = `<div class="rog-grade">${medidor(t.acento, t.linha, t.tinta, 72)}<div style="display:grid;gap:7px"><span style="font-size:11px;color:var(--a-tinta2)">CPU · 72 °C</span><div class="barra-tel" style="--c:${t.acento}"></div><span style="font-size:11px;color:var(--a-tinta2)">Ventoinha · 3.240 RPM</span><div class="barra-tel" style="--c:${t.etqs[0][1]};width:55%"></div></div></div>`;
+  if (t.constelacao || (x === "const" && !t.constelacao)) especial = constelacao() + `<div class="pilulas"><span class="pilula">Rede</span><span class="pilula">Transporte</span><span class="pilula">Cabos</span></div>`;
+  const tip = `Fórmula: dotação − empenhado
+Dotação: R$ 1.200.000,00
+Empenhado: R$ 830.000,00
+Fonte: amostra fictícia`;
+  const corpo = `
+    <div class="a-corpo">
+      ${rogMenu}
+      <h4 class="a-h">Execução do exercício</h4>
+      <p class="a-p">Texto corrente na fonte do design, com a cor secundária e a largura de leitura confortável.</p>
+      <div class="a-seg" aria-hidden="true"><span class="on">Resumo</span><span>Detalhes</span><span>Histórico</span></div>
+      <div class="a-cartoes">
+        <div class="a-cartao" style="--c:${c1}"><span class="rot">Saldo disponível</span><span class="val" tabindex="0" data-tip-t="Saldo disponível" data-tip="${esc(tip)}">R$ 370.000,00</span><span class="nota">dotação − empenhado</span></div>
+        <div class="a-cartao" style="--c:${c2}"><span class="rot">Execução</span><span class="val" tabindex="0" data-tip-t="Execução" data-tip="Fórmula: empenhado ÷ dotação × 100
+Empenhado: R$ 830.000,00
+Dotação: R$ 1.200.000,00">69,2%</span><span class="nota">empenhado ÷ dotação</span></div>
+      </div>
+      ${especial}
+      <table class="a-tab"><thead><tr><th>Item</th><th class="n" style="text-align:right">Valor</th></tr></thead>
+        <tbody><tr><td>Pessoal</td><td class="n">R$ 512.300,00</td></tr><tr><td>Custeio</td><td class="n">R$ 248.900,00</td></tr><tr><td>Investimento</td><td class="n">R$ 68.800,00</td></tr></tbody></table>
+      <div class="a-linha-acoes"><span class="a-btn">Exportar</span><span class="a-btn pri">Gravar</span> ${etqs}</div>
+      ${x === "livro" ? ornamento(t.vars["--a-dourado"]) : ""}
+    </div>`;
+  const miolo = t.lateral
+    ? `<div class="a-miolo"><div class="a-lado" aria-hidden="true"><span class="on">Resumo</span><span>Portas</span><span>Segurança</span><span>Backup</span></div>${corpo}</div>`
+    : corpo;
+  return `<div class="amostra x-${x}${t.lateral ? " lateral" : ""}" style="${esc(varsDoTema(t))}">
+    <div class="a-topo"><span class="a-marca">${marca}</span><b>${esc(d.nome.split(" (")[0])}</b>${chip}<span class="a-selo"><i></i>${esc(t.nome)}</span></div>
+    ${topoExtra}${miolo}</div>`;
+}
+
+function amostraSlides(d){
+  return `<div class="slides">${d.slides.map(s => {
+    const v = Object.entries(s.v).map(([k,val]) => `--s-${k}:${val}`).join(";");
+    return `<div class="slide" style="${v};--s-titulo:${esc(s.titulo)},serif">
+      <div class="s-tit">Panorama do exercício</div><div class="s-sub">Tema ${esc(s.nome)} · corpo ≥ 28 px em 1920 × 1080</div>
+      <div class="s-grade"><div class="s-card">Executado<b>69,2%</b><div class="s-pontos">${s.pts.map(c => `<i style="--c:${c}"></i>`).join("")}</div></div><div class="s-card">Entregas<b>148</b>sucesso · aviso · erro · acento 2</div></div>
+      <span class="s-nome">${esc(s.nome)}</span></div>`;
+  }).join("")}</div>`;
+}
+
+function amo(hex){
+  if (!hex || hex === "—") return `<span class="tenue">—</span>`;
+  return `<span class="amo"><i style="--c:${esc(hex)}"></i>${esc(hex)}</span>`;
+}
+
+const CONTRASTE = { "--tinta-3":"Contraste (tema claro)\nSobre papel: 3,84:1\nSobre carta: 4,30:1\nUso: só legendas e rótulos não essenciais", "--latao":"Contraste (tema claro)\nSobre papel: 4,10:1\nSobre carta: 4,59:1\nUso: valores só sobre carta, ≥ 14 px seminegrito", "--ocre":"Contraste (tema claro)\nSobre papel: 4,23:1\nSobre carta: 4,74:1\nUso: valores só sobre carta, ≥ 14 px seminegrito" };
+
+function secao(d, n){
+  const sist = d.sistemas.map(([s, obs]) => `<span class="etq" style="--cor:${d.fora ? "var(--tinta-2)" : "var(--ardosia)"}"${obs ? ` tabindex="0" data-tip-t="${esc(s)}" data-tip="${esc(obs)}"` : ""}>${esc(s)}</span>`).join(" ");
+  const tipos = d.tipos.map(([papel, desc, ex, fam, peso]) => `<div class="tipo"><div class="papel">${esc(papel)}</div><div class="ex" style="font-family:${esc(fam)};font-weight:${peso || 500}">${esc(ex)}</div><div class="pilha">${esc(desc)}</div></div>`).join("");
+  const linhas = d.cores.map(([tk, c, e, uso]) => {
+    const dica = d.id === "papel-e-tinta" && CONTRASTE[tk] ? ` tabindex="0" class="calc" data-tip-t="${esc(tk)}" data-tip="${esc(CONTRASTE[tk])}"` : "";
+    return `<tr><td class="tk"><span${dica}>${esc(tk)}</span></td><td>${amo(c)}</td><td>${amo(e)}</td><td>${esc(uso)}</td></tr>`;
+  }).join("");
+  const nomesTemas = d.slides ? "" : d.temas.map(t => t.nome).join(" · ");
+  const paineis = d.tipoAmostra === "slides" ? amostraSlides(d)
+    : `<div class="paineis">${d.temas.map(t => `<div><p class="painel-rot"><span class="selo"><span class="pt" style="--cor:${t.acento}"></span>${esc(t.nome)}</span></p>${amostraUI(d, t)}</div>`).join("")}</div>`;
+  const cabCores = d.id === "rog" ? ["Claro","ROG Dark"] : ["Claro","Escuro"];
+  return `<section class="bloco design" id="${d.id}" style="--acento:${d.cor}">
+    <header><span class="num-ds">${String(n).padStart(2,"0")}</span><h2>${esc(d.nome)}</h2>
+      <span class="selo"><span class="pt" style="--cor:${d.fora ? "var(--ocre)" : d.cor}"></span>${esc(d.rotulo)}</span>
+      <span class="legenda">${esc(d.registro)}</span></header>
+    <p style="margin:0 0 12px;color:var(--tinta-2)">${esc(d.resumo)}</p>
+    ${d.divergencia ? `<div class="aviso-div" role="note"><b>Divergência entre registro e código.</b> ${d.divergencia}</div>` : ""}
+    <div class="meta">
+      <div><h4>Aplicado em</h4><div class="sistemas">${sist}</div></div>
+      <div><h4>${d.id === "papel-e-tinta" ? "Regras principais" : d.fora ? "Características (do código)" : "Diferenças em relação à base"}</h4><ul>${d.diferencas.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+    </div>
+    <h4 class="painel-rot" style="text-transform:uppercase;letter-spacing:.06em">Tipografia</h4>
+    <div class="tipos">${tipos}</div>
+    <h4 class="painel-rot" style="text-transform:uppercase;letter-spacing:.06em">Componentes${nomesTemas ? " · " + esc(nomesTemas) : ""}</h4>
+    ${paineis}
+    <details class="cores-det"${d.id === "papel-e-tinta" ? " open" : ""}><summary>Cores e tokens (${d.cores.length})</summary>
+      <div class="cores-wrap"><table class="cores"><thead><tr><th>Token</th><th>${cabCores[0]}</th><th>${cabCores[1]}</th><th>Uso</th></tr></thead><tbody>${linhas}</tbody></table></div>
+    </details>
+  </section>`;
+}
+
+(function montar(){
+  let html = "", grupo = "", nav = "";
+  DESIGNS.forEach((d, i) => {
+    if (d.grupo !== grupo){ grupo = d.grupo; html += `<h2 class="grupo-tit">${esc(grupo)}</h2>`; }
+    html += secao(d, i + 1);
+    nav += `<a href="#${d.id}"><i style="--cor:${d.fora ? "var(--tinta-3)" : d.cor}"></i>${esc(d.nome)}</a>`;
+  });
+  nav += `<a href="#indice-sistemas"><i style="--cor:var(--ardosia)"></i>Índice sistema → design</a>`;
+  document.getElementById("designs").innerHTML = html;
+  document.getElementById("indice").innerHTML = nav;
+  const cor = (s) => /^(aplicado|registrado|referência|fonte)/.test(s) ? "var(--musgo)" : /código|amostrado/.test(s) ? "var(--ocre)" : "var(--tinta-3)";
+  document.getElementById("tab-indice").innerHTML = INDICE.map(([s, ds, sit]) => `<tr><td>${esc(s)}</td><td>${esc(ds)}</td><td><span class="selo"><span class="pt" style="--cor:${cor(sit)}"></span>${esc(sit)}</span></td></tr>`).join("");
+  const reg = DESIGNS.filter(d => !d.fora).length, fora = DESIGNS.filter(d => d.fora).length;
+  const cont = document.getElementById("contagem");
+  cont.textContent = `${reg} designs registrados · ${fora} fora do padrão`;
+  cont.parentElement.setAttribute("tabindex", "0");
+  cont.parentElement.setAttribute("data-tip-t", "Contagem");
+  cont.parentElement.setAttribute("data-tip", `Registrados: base + 8 variantes do design-system.md §9 + DSN-0002 = ${reg}\nFora do padrão: blocos amostrados do código = ${fora} (seplag e seplag2 num só bloco)`);
+})();
+
+/* botão de tema */
+document.getElementById("btn-tema").addEventListener("click", () => {
+  const raiz = document.documentElement;
+  const atual = raiz.getAttribute("data-tema") || (matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro");
+  const novo = atual === "escuro" ? "claro" : "escuro";
+  raiz.setAttribute("data-tema", novo);
+  try { localStorage.setItem("ds-amostras-tema", novo); } catch (e) {}
+});
+</script>
+<script>
+/* Motor de dicas: cópia de componentes/dicas.js */
+(function () {
+  let balao = null, alvoAtual = null;
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  function montar() { if (balao) return balao; balao = document.createElement("div"); balao.className = "dica"; balao.setAttribute("role", "tooltip"); document.body.appendChild(balao); return balao; }
+  function corpo(texto, titulo) {
+    const linhas = String(texto).split("\n").map((l) => l.trim()).filter(Boolean);
+    return (titulo ? '<span class="t">' + esc(titulo) + "</span>" : "") + linhas.map((l) => '<span class="l">' + esc(l).replace(/^([^:]{3,30}):/, "<b>$1:</b>") + "</span>").join("");
+  }
+  function posicionar(alvo) {
+    const r = alvo.getBoundingClientRect(), d = balao.getBoundingClientRect(), folga = 9;
+    let topo = r.top - d.height - folga;
+    if (topo < 8) topo = Math.min(window.innerHeight - d.height - 8, r.bottom + folga);
+    const esq = Math.max(8, Math.min(r.left + r.width / 2 - d.width / 2, window.innerWidth - d.width - 8));
+    balao.style.top = Math.max(8, topo) + "px"; balao.style.left = esq + "px";
+  }
+  function mostrar(alvo) {
+    const texto = alvo.getAttribute("data-tip"); if (!texto) return;
+    montar(); alvoAtual = alvo; balao.innerHTML = corpo(texto, alvo.getAttribute("data-tip-t"));
+    balao.style.maxWidth = Math.min(380, window.innerWidth - 24) + "px"; balao.classList.add("visivel"); posicionar(alvo);
+  }
+  function esconder() { if (balao) balao.classList.remove("visivel"); alvoAtual = null; }
+  const alvoDe = (ev) => (ev.target.closest ? ev.target.closest("[data-tip]") : null);
+  document.addEventListener("mouseover", (ev) => { const alvo = alvoDe(ev); if (alvo === alvoAtual) return; alvo ? mostrar(alvo) : esconder(); });
+  document.addEventListener("focusin", (ev) => { const a = alvoDe(ev); if (a) mostrar(a); });
+  document.addEventListener("focusout", esconder);
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") esconder(); });
+  window.addEventListener("scroll", esconder, true);
+  window.addEventListener("resize", esconder);
+})();
+</script>
+</body>
+</html>
